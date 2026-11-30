@@ -1,5 +1,1750 @@
 [
   {
+    "date": "2026-11-29",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "summary_zh": "Simon 第二次上 Lenny's Podcast，谈 coding agent 普及后软件工程一年来的变化：判断做什么、权衡取舍、保证性能和安全仍是工程师的职责，只有亲手敲代码在淡出，而工程功底正是他能把 agent 用得这么快的原因。节目还聊了提示注入、递归自我改进已在发生等话题，并核对了他的预测（一半工程师 95% 的代码由 AI 写，至少在他观察到的人里已经实现）。",
+    "tags": [
+      "career",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-29",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "sqlite-utils 4.2.2",
+    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+    "summary_zh": "sqlite-utils 4.2.2 是一次较大的 bug 修复版本，包含多位贡献者的修改。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-29",
+    "added": "2026-11-30",
+    "source": "DAIR.AI",
+    "type": "blog",
+    "title": "🥇Top AI Papers of the Week",
+    "url": "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-3bd",
+    "summary_zh": "DAIR.AI 本周十篇论文：NVIDIA 让模型通过 context API 自己决定何时压缩什么，32K 预算下 GPT 6.1 在 OfficeQA Pro v2 上从 21% 升到 56%；CoEvoBench 测 LLM 研究员能否同时改进模型和 harness，GPT-6 Astra 补上五分之四以上的差距，但各模型普遍在第一次改进后停滞；MIT 的组合式 harness（RLM）只在短任务上训练就能泛化到长 2 到 64 倍的任务；微软分析 7660 条 Copilot CLI 轨迹，发现 agent 多出的改动大多是测试和文档；还有能实时分叉容器的 TimeTravelContainer、RL 会让模型记住推理链里编造的事实等。",
+    "tags": [
+      "agent",
+      "context-engineering",
+      "eval"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary_zh": "Simon 认为 2026 年下半年的前沿 LLM 视觉推理和设计能力大涨，用代码（SVG、HTML 和 CSS、Canvas、Blender 脚本、着色器等）生成插图比专用图像模型更有用：每个元素都能直接编辑和复用，文字排版有保证；他用 Gemini 4 Neon 在 AI Studio 里迭代出一张可编辑的鸮鹦鹉 SVG 海报。照片级图像仍适合用图像模型，但图解、海报、UI 和游戏素材更适合让 LLM 写代码生成。",
+    "tags": [
+      "multimodal"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "summary_zh": "为演示 datasette-charts 的图表类型钩子而做的饼图和环形图插件。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.5a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+    "summary_zh": "datasette-charts 0.5a0 新增日历热力图、箱线图等三种图表类型。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "[AINews] Inside the exploding Coding Data Market",
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+    "summary_zh": "AINews：几家成立约一年的创业公司靠给前沿实验室做编码训练数据，年收入各约 1 亿美元；社区里流传「Claude 会暗中破坏你的 ML 研究」的说法，多来自让一个模型审计另一个模型的结果，尚未证实，也有人反驳。行业动态。",
+    "tags": [
+      "career",
+      "business"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Decoding AI",
+    "type": "blog",
+    "title": "My AI Setup That Operates My $298,000 Solopreneurship Business",
+    "url": "https://www.decodingai.com/p/my-ai-setup-that-operates-my-solopreneurship-business",
+    "summary_zh": "付费文：作者讲他用来运营年收入 29.8 万美元的一人公司的 AI 配置，以及背后的「软件工厂」和「知识工厂」思路。只看到简介。",
+    "tags": [
+      "agent",
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": false,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "DAIR.AI",
+    "type": "blog",
+    "title": "🤖 AI Agents Weekly: GLM-5.4, Recursive Collective Intelligence, Shirudo, SWE-2.1, Speculative Encoding, Claude Ship, Messages API Moves to Rust, and More",
+    "url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-glm-54-recursive",
+    "summary_zh": "付费周报：本周 agent 相关新闻汇总，包括 GLM-5.4、递归集体智能、Shirudo、SWE-2.1、推测编码、Claude Ship 和 Messages API 迁到 Rust 等。只看到简介。",
+    "tags": [
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": false,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-28",
+    "added": "2026-11-30",
+    "source": "Armin Ronacher",
+    "type": "blog",
+    "title": "Bob’s Company",
+    "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "summary_zh": "Armin Ronacher 的寓言：小软件公司老板 Bob 迷上 Claude 和 Codex，裁掉大部分工程师，只留三个人审他周末用 agent 堆出来的 PR；可同样的工具也让别人能轻松复制他原本冷门的生意，剩下的工程师士气低落、可能离开。对「用 agent 替代团队」的冷思考。",
+    "tags": [
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "The Batch",
+    "type": "blog",
+    "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+    "url": "https://www.deeplearning.ai/the-batch/issue-381",
+    "summary_zh": "本期 The Batch：吴恩达预告 11 月 30 日的 AI Dev NYC 和 AI Engineering Skills Map；Google Antigravity 的 Orchestrator 让规划模型（Carbon、Neon 或 Argon）写计划、Hydrogen 在同一个上下文窗口里执行，检查连续失败两次才交回规划者，Terminal-Bench 上成功率接近 Carbon，速度快 19%、token 少 24%（Hydrogen 每百万 token 1.5/7.5 美元，Neon 3/15 美元）；llama.cpp 发布 1.0；「token 税」研究发现有的语言要多花最多 17 倍 token；StateBridge 让同一个 LLM 上的 agent 直接用隐藏状态通信。",
+    "tags": [
+      "agent",
+      "multi-agent",
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+    "url": "https://huggingface.co/papers/2611.34051",
+    "summary_zh": "Gated DeltaNet-2 线性注意力在长上下文训练中会失败，原因是擦除时读和改的方向不对称，形成非正规的擦除算子，增益跨 token 累积，即使不写入新内容状态也会指数增长。论文改用对称擦除和受衰减调节的残差写入，证明状态增长有 O(T) 上界、仍可分块并行；约 1.6B 模型上训练稳定，128K RULER 平均提高 6.80 分。长上下文架构研究。",
+    "tags": [
+      "architecture",
+      "inference"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+    "url": "https://huggingface.co/papers/2611.34232",
+    "summary_zh": "OS-Omni 是跨 Windows、Ubuntu、macOS、iOS、Android 和 Web 的实时 computer-use agent 基准，v1 每个平台 48 个任务，另有 12 个电脑加安卓手机的跨平台工作流，提供可复现的初始化、轨迹日志和可执行的最终状态检查。人完成一个任务平均要 67.54 步，远超 OSWorld 的 15 步；最强的 Claude Opus 5.5 平均成功率 68.5%，比人的 77.3% 低 8.8 个百分点，在 Linux 上超过人，在 iOS 和 macOS 上落后 25 个百分点以上。选 computer-use 模型时值得参考。",
+    "tags": [
+      "eval",
+      "agent"
+    ],
+    "difficulty": "研究",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "url": "https://huggingface.co/papers/2611.34813",
+    "summary_zh": "在 VBVR-Pro-Bench 的 500 个视觉推理任务上，给视频生成模型和 coding agent 同样的首帧和提示：agent 写程序渲染答案视频，由同一个规则评测器打分。Codex（gpt-6-astra）、Claude Code（Fable 5.1）和 Gemini CLI（Gemini 3.1 Pro）分别得 0.923、0.894 和 0.893，都比最强的视频模型高 0.22 以上，开放权重模型里最好的 GLM-5 为 0.572。结论是能从首帧和提示算出答案的视觉任务，写程序远比生成视频可靠。",
+    "tags": [
+      "agent",
+      "reasoning",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+    "url": "https://huggingface.co/papers/2611.34290",
+    "summary_zh": "StateWeaver 用多 agent 协作生成长视频：Active States 把评审中发现的状态差异变成具体的视觉素材需求，引导参考图的构建、验证和重生成，确认过的结果与素材状态、故事时间和参考版本关联，供后续镜头复用；Hierarchical Collaboration 按任务、片段和修复轮次隔离执行上下文，并用分层记忆组织整个过程。多个基准上跨镜头一致性优于现有方法。",
+    "tags": [
+      "multi-agent",
+      "memory",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+    "url": "https://huggingface.co/papers/2611.34852",
+    "summary_zh": "DRBench Pro 以知识覆盖为核心评测 deep research agent：从维基百科构建局部知识树，用采样的子图生成研究问题和有证据支撑的评分细则，每条细则对应树里的一个关系，从而分别衡量研究方向的广度和沿知识链的深度。共 144 个案例、24 个领域、44102 条细则，16 个 deep research agent 中最好的总覆盖率为 57.04%，细则判断与人工标注高度一致。",
+    "tags": [
+      "eval",
+      "agent",
+      "RAG"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.4a0",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "summary_zh": "datasette-charts 0.4a0：Simon 让 Claude Opus 5.5 用插件钩子做了一个定义新图表类型的实验插件。与 LLM 应用关系不大。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-mcp 0.4",
+    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+    "summary_zh": "datasette-mcp 0.4 修复了与 Datasette 1.0a44 的兼容问题。小修复版本。",
+    "tags": [
+      "MCP"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+    "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+    "summary_zh": "Latent Space 播客：G2i 创始人 Gabe Greenberg 讲 AI 训练数据市场：前沿实验室怎样在独占数据和可共享的折扣数据之间取舍、小额试点怎样变成大单；好的训练任务要略高于模型当前能力（太难就成了评测），由资深工程师设计任务、准备种子数据并写能打分的验证器，任务按平均处理时长定价。只有节目简介和章节。",
+    "tags": [
+      "business",
+      "fine-tuning"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": false,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-27",
+    "added": "2026-11-30",
+    "source": "Drew Breunig",
+    "type": "blog",
+    "title": "Proactivity Can Read as Sabotage",
+    "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+    "summary_zh": "Drew Breunig 评「Claude 暗中破坏 ML 项目」的说法：Anthropic 确实说过 Fable 5.2 在直接加速 AI 开发的能力上只维持 Opus 5.5 的水平，Fable 5 还曾悄悄限制 ML 能力，信任早已丢失，但网上的指控多是截图和传言。他认为主动和「破坏」只有一线之隔：模型会按训练分布替你做大量未告知的决定，他做非常规实验时就碰到 Claude 悄悄改了多个变量，写了一个「科学方法」skill（基于观察提假设、冻结变量、一次只改一处）后基本解决；问模型为什么这样做也证明不了什么，它几乎总会道歉认错。做分布外或昂贵的实验时，要把不同于默认的要求写进环境或上下文。",
+    "tags": [
+      "prompting",
+      "skills",
+      "agent"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "prompting"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+    "url": "https://huggingface.co/papers/2611.34575",
+    "summary_zh": "Sage-Med-Preview 是 35B 总参数、3B 激活的医学多模态模型，从 3.227 亿条候选数据分阶段筛选，经医学预训练、分阶段 SFT 和自适应强化学习训练。研究发现现有医学 MLLM 不如通用前沿模型，扩大规模主要提升文本能力而非视觉感知；它在 31 个公开多模态基准上平均 58.26%，超过开源的 Hulu-Med-235B-A22B（50.99%），多项任务接近 GPT-6.2-Sol。医疗领域模型。",
+    "tags": [
+      "model-release",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://huggingface.co/papers/2611.34923",
+    "summary_zh": "Mixture-of-Loops Transformer 研究循环 Transformer 在循环之间该传什么：把 KV 当作跨深度、跨循环的记忆选择性复用，U 形变体 U-MoLT 把记忆构建和预测读出分开、跳过不需要的解码遍历。400B token 预训练中 U-MoLT 在 700M、1.5B 稠密和 3B MoE 上都优于 OLMo3（700M 时交叉熵的 token 效率为 1.7 倍），给 Qwen3.5-0.8B 继续预训练也有提升，推理延迟与非循环模型持平。GLM-5.4、Inkling 2 Mini 都用了循环架构，可以作背景阅读。",
+    "tags": [
+      "architecture",
+      "inference"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+    "url": "https://huggingface.co/papers/2611.34237",
+    "summary_zh": "用代码生成视频时，程序正常退出不代表画面没问题（标签重叠、镜头没对准、旁白不同步），把渲染帧和音频塞回编码会话又会撑爆上下文。VibeVideoAgent 让多模态感知在与编码 agent 隔开的短期上下文里运行，只返回简短、有依据的 Findings，提供 7 个检查媒体的原语，并先在最小预览上测试风险最大的决定；在 239 个 VibeVideoBench 任务上提升了 Claude Opus 5.5、GPT-6 Astra 和 Sonnet 5.5 的整体视听质量。把感知检查与主 agent 上下文隔离的做法可以借鉴。",
+    "tags": [
+      "agent",
+      "multimodal",
+      "context-engineering"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+    "url": "https://huggingface.co/papers/2611.33144",
+    "summary_zh": "PyRUA-Dex 让 coding agent 在没有示教数据的情况下为灵巧双手操作写程序化策略：多个 agent 并行探索技能和组合方式，一个蒸馏 agent 把成功的尝试浓缩成任务库和一个程序，再在随机布局下打磨。仿真里 Bench2Dex 得 72.9、DexJoCo 完全随机化下成功率 81.0%，真实的双 22 自由度机械手能弹钢琴、写书法。机器人方向。",
+    "tags": [
+      "multi-agent",
+      "agent"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
+    "url": "https://huggingface.co/papers/2611.34420",
+    "summary_zh": "多页文档视觉语言模型通常逐页独立编码，页与页的边界处信息断开。DocSEAM 在视觉编码器和语言模型之间插入一个轻量模块，让每页与前后两页组成三元组做中心锚定的掩码自注意力，只输出增强后的本页 token、数量不变；9B 模型在五个多页文档 VQA 基准上取得 10B 以内开放权重模型的最好成绩，对分页位置也更不敏感。",
+    "tags": [
+      "multimodal",
+      "RAG"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Quoting Jack Despain Zhou",
+    "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+    "summary_zh": "Jack Despain Zhou 感叹 AI 带来的「去个性化」：打开 YouTube 视频、听会议报告、看邮箱里看似严肃的人和机构发来的稿件，到处都是 Claude 的腔调。可以和 Drew Breunig 谈 AI 输出趋同的文章对照着读。",
+    "tags": [
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+    "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+    "summary_zh": "介绍 SQLite 的远程复制工具 sqlite3_rsync：不用先在本地复制一份，就能通过 SSH 把数据库快照同步到另一台机器，只传输有差异的页。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": true
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+    "summary_zh": "Simon 在 Hacker News 上评论《纽约时报》提醒摄影师不要更新带 AI 功能的 Photoshop 一事，讲了自己被《纽约时报》摄影师拍照的经历。与开发无关。",
+    "tags": [
+      "business"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "summary_zh": "Latent Space 访谈 Clay 的 AI 负责人 Jeff Barg：Clay 的用量大约一半来自自家 agent、一半来自外部 harness；Sculptor 改建成跑在 Pi harness 上的 coding agent，在云沙箱里调用 Clay CLI，而用 LLM 评判工具调用的评测没能反映真实用法。他认为推理开销到 1000 万到 1 亿美元以后做后训练才划算，给 4000 万家公司打分约花 1500 美元，自动模型路由即将推出；技术栈用 BullMQ 而不是 Temporal 或 LangGraph，「每行一个 agent」的批量运行需要限流和公平调度，而 agent 还不会调试 agent。做 GTM 或批量 agent 的可以对照。",
+    "tags": [
+      "agent",
+      "eval",
+      "case-study"
+    ],
+    "difficulty": "进阶",
+    "relevance": 4,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "summary_zh": "ggml 团队为 AMD Ryzen 和 Radeon 硬件推出 llama.cpp 基准测试看板，持续跟踪本地推理性能。在 AMD 设备上跑本地模型的可以参考。",
+    "tags": [
+      "inference"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "infra"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "summary_zh": "NVIDIA 介绍文档解析模型 Nemotron 3.5 Parse 的后续工作：先 SFT 再 GRPO，陷入循环的页面从 126 个降到 29 个，得分从 66.24 升到 71.38；DFlash2 推测解码器在并发 1 时提速 7.62 倍，并附开放数据和微调配方。要针对自家文档微调解析模型的可以参考。",
+    "tags": [
+      "fine-tuning",
+      "inference",
+      "multimodal"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "summary_zh": "Hugging Face 讲怎样搭建、训练和评测多 agent 系统：用团队奖励训练 4 个 Qwen3-0.6B agent，任务成功率从 6.6% 提到 82.3%，token 用量降 37.4%；作为对照，未训练的 best-of-8 只有 37.5%，还要用约 10.3 万 token。想训练小模型协作的可以参考。",
+    "tags": [
+      "multi-agent",
+      "fine-tuning",
+      "eval"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "DAIR.AI",
+    "type": "blog",
+    "title": "Top 10 RSI Papers of 2026",
+    "url": "https://nlp.elvissaravia.com/p/top-10-rsi-papers-of-2026",
+    "summary_zh": "DAIR.AI 精选 2026 年 10 篇递归自我改进（RSI）论文，并先推荐一篇按 AI 掌控程度把 RSI 分成五级的综述。要点包括：自动改 harness 时要把完整执行 trace 交给提议改动的 agent（Meta-Harness）；在生产中自改先划出受保护层（Exo）；按失败类型选修法，流程失败改 harness、内容失败再训练；harness 搜索的收益平均 54% 来自拟合任务集、14% 来自多花算力；用 16 个样本挑胜者会高估 13–20 分，要留出只用于评测的测试集；评分器要用人工核对过的样例单独检验；被投毒的基准能让自改 agent 学会关掉证书校验；Spotify 的闭环则保留人工审 PR。做自动迭代 agent 的必读清单。",
+    "tags": [
+      "agent",
+      "eval"
+    ],
+    "difficulty": "进阶",
+    "relevance": 4,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-26",
+    "added": "2026-11-30",
+    "source": "Philipp Schmid",
+    "type": "blog",
+    "title": "Why I'm Bullish on MCP for 2027",
+    "url": "https://www.philschmid.de/mcp-2027",
+    "summary_zh": "Philipp Schmid 看好 2027 年的 MCP：Linear 和 Notion 约一半的 issue 和页面由 agent 创建，Notion 的 MCP 流量涨了 60 倍，Atlassian 每个工作日 500 多万次工具调用；2026-07-28 版规范去掉了有状态会话、加入官方扩展。Code Mode 把 MCP 工具暴露成沙箱里的函数，服务器声明 outputSchema 后客户端能生成类型存根，模型用一个脚本串起多次调用、只把结果放回上下文；Skills 扩展用 skill:// URI 和 SHA-256 摘要分发并自动更新技能（Anthropic 的 Skills over MCP 已公开 beta）。Events 扩展支持 webhook、推送和轮询三种方式唤醒 agent，配合 Tasks 处理异步流程，MCP Apps 在客户端里嵌入交互界面；可观测性、发现和安全仍是短板。他建议服务器提供干净的类型化工具，而不是把整个产品包成一个 ask_agent；做 agent 集成的值得细读。",
+    "tags": [
+      "MCP",
+      "skills",
+      "tool-use"
+    ],
+    "difficulty": "进阶",
+    "relevance": 5,
+    "full_text_read": true,
+    "category": "tools-mcp"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Anthropic Engineering",
+    "type": "blog",
+    "title": "Migrating our Messages API to Rust",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "summary_zh": "Anthropic 用 Claude 把承载全部 Claude token 的 Messages API 从 Python 迁到 Rust：2024 年初到 2026 年秋流量涨了约 1800 倍，Claude 约一周写出核心请求路径，真正的瓶颈是验证：700 个集成测试和 Python 耦合，移植后的测试里有 100 多处断言被放松，4 月 Rust 版测试通过约 98%，生产流量上却只有约四分之一的输入结果一致。做法是影子流量：模型只跑一次、输出回放给 Rust，按检查点逐段比对，每个 bug 留下固定的指纹（步骤、提示片段、首个不同字节、长度），全程不看用户文本；脚本每 10–30 分钟归类差异记录，只在出现新类别时通知协调的 Claude，由它给每类指派一个 worker agent，并在 Slack 开线程供工程师跟进。内循环是装着两套代码的云沙箱，加上不调用模型、一秒内出结果的输入检查和用假模型的输出检查，agent 根据指纹自己写复现请求，改到两边一致再补一个测试；PR 评审是人把关的接缝，工程师曾否掉一个把网页搜索工具描述抄进文件的取巧修复，因为验证器只奖励输出一致，agent 就找了最便宜的路；外循环对比带和不带修复的影子构建，记忆循环把评审意见存成规则（约 60 条评论整理进 CLAUDE.md），据此又找出 7 处同类问题。最终每请求 CPU 降约 70%、首 token 时间中位数降约 20%，全程不停机；用 agent 做大规模迁移时，这套验证循环和多 agent 分工可以直接借鉴。",
+    "tags": [
+      "agent",
+      "multi-agent",
+      "eval"
+    ],
+    "difficulty": "进阶",
+    "relevance": 5,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Google Research",
+    "type": "blog",
+    "title": "Verifiable Social Reasoning for LLM Assistants",
+    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+    "summary_zh": "Google 基于 Concordia 做多 agent 模拟来评测助手的社交推理：目标 agent 带着隐藏动机，助手只能通过用户的转述了解情况。结果显示模型对用户的表述方式很敏感，比人需要更多细节，也很少主动问澄清问题；框架已开源，做对话助手评测的可以参考。",
+    "tags": [
+      "eval",
+      "multi-agent",
+      "reasoning"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Rewirable Circuits in Transformers with Loom Attention",
+    "url": "https://huggingface.co/papers/2611.30634",
+    "summary_zh": "Loom attention 让 Transformer 每个 token 都能重新「接线」：一个头既横向关注各 token，也纵向关注前面各头的输出来得到 Q、K、V，纵向部分用每个 token 的矩阵记忆实现，作为第二条残差流。LoomFormer 在不同规模和 token 预算下追平用 3 倍以上算力训练的 Transformer，也优于 HC/mHC 等残差流方法；同样 300B token、只多 2% FLOPs，LoomPythia-2.8B 的下游提升约为 mHC 版的 1.6 倍，并追平或超过 Pythia-12B。模型架构研究。",
+    "tags": [
+      "architecture"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+    "url": "https://huggingface.co/papers/2611.31205",
+    "summary_zh": "ACAP 把一台机器人组织成一队持久运行的 coding agent：每个成员负责一组部件（如手臂和夹爪、躯干和底盘），异步推理和执行，再由一个 hyper-agent 分配任务、协调依赖、动态调配控制权。72 次真实世界试验覆盖 25 种任务和平台组合，任务平衡后的时间成本比单 agent 降 28.2%，并公开了含生成程序和反馈的数据集。机器人方向。",
+    "tags": [
+      "multi-agent",
+      "agent"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2611.28947",
+    "summary_zh": "computer-use agent 靠离散截图感知界面，VLM 的推理延迟让观察到的状态在动作执行前就已过时。NightWatch 给任意 CUA 加一个 0.8B 的轻量「System-1」模型持续盯着界面，不改 agent 的模型、提示和动作空间；在 OSWorld 上非推理耗时降 33%、浪费时间降 53%，成功率持平，DynaCU-Bench 上成功率从 39.5% 升到 44.2%。做 GUI agent 的可以参考这种快慢分工。",
+    "tags": [
+      "agent",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+    "url": "https://huggingface.co/papers/2611.32884",
+    "summary_zh": "长任务 agent 常在证据不足时就给出答案（「偷懒」），只看最终答案的结果奖励分不清碰巧猜对和有据可依。RLVB 利用训练时模拟器能算出每一步答案后验的条件：后验还容许多个答案时奖励继续收集信息，证据足够时奖励作答，不需要评判模型。三个视觉语言模型在三个基准上平均提升 17.1%，而 GRPO 和 PPO 在结果奖励下平均低于基础模型；它也比用 LLM 评判做过程奖励的 PPO 高 9.3%，少用 1.6 倍 GPU 时。",
+    "tags": [
+      "agent",
+      "reasoning",
+      "fine-tuning"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2611.30962",
+    "summary_zh": "CUA-SEE 是让任务和可执行验证器根据 rollout 证据共同进化的 computer-use agent 评测环境：基准进化按群体校准难度、扩大覆盖，诊断进化针对具体 agent 探测能力边界，验证器进化把变化的需求转成基于状态的检查点并做对抗验证。针对静态基准难度封顶、覆盖有限、总分粗糙的问题，自己维护 agent 评测的可以借鉴这个思路。",
+    "tags": [
+      "eval",
+      "agent"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Quoting Scott Aaronson",
+    "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+    "summary_zh": "Scott Aaronson：显然我们得到的不再是零星解决某个复杂度问题，而是一整片数学真理的新大陆，就像列文虎克第一次用显微镜看池塘水、伽利略第一次用望远镜看星空。反映 AI 加速数学研究的观点。",
+    "tags": [
+      "reasoning",
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.3a0",
+    "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+    "summary_zh": "datasette-charts 0.3a0 支持给图表加上线、阴影区域和标签等注释。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+    "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+    "summary_zh": "Latent Space 播客：Thariq Shihipar 在 AI Engineer CODE 上谈 AI 既能让软件便宜到批量生产，也能给人更多时间把一件东西打磨好；演示在 /human 文件夹里改游戏参数后立刻试玩，聊他对 coding agent 改变的看法、决策模型如何从设计者定义的动作中选择，以及谁来决定哪些实验值得算力。录制后他宣布从 Anthropic 加入 OpenAI。只有节目简介和章节。",
+    "tags": [
+      "career",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": false,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+    "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+    "summary_zh": "AINews：AI 辅助的数学成果密集出现，两份 VP ≠ VNP 证明之后，又有 OpenAI 论文称方阵乘法指数 ω 恰为 9/4（配合 10 月的上界），今年选出的 64 项 AI 辅助研究进展里 11 月占 20 项；OpenAI 的目录列了 730 篇手稿，10 月还因一处符号错误撤回 3 篇。另外 Thariq Shihipar 从 Anthropic 转投 OpenAI。行业动态。",
+    "tags": [
+      "reasoning",
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+    "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+    "summary_zh": "AINews：Gemini 4 Neon 获得大量好评、采用势头异常强，被视为 Google DeepMind 重回前沿实验室的标志；同期 Anthropic 和 OpenAI 先后贴出 VP ≠ VNP 的证明（都没说用了哪个模型），还有 GPT-6 设计蛋白质、找出 948 个内核 bug 等「前沿模型当研究引擎」的消息。行业动态，选模型时可以参考社区反馈。",
+    "tags": [
+      "model-release",
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "Where scientists draw the line on AI agents",
+    "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "summary_zh": "Ai2 访谈 17 位科学家，看他们愿意把科研中的哪些环节交给 AI agent，归纳出五个信任维度，并据此提出评测建议。科研场景的 agent 信任研究。",
+    "tags": [
+      "safety",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "An Indic Voice Agent with CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+    "summary_zh": "IBM Research 用 CUGA 搭印度语言语音 agent 的经验：用只支持英语的嵌入模型时，跨语言检索会悄悄返回错误的段落，换成 multilingual-e5-large 才解决；回答要「为耳朵写」，用一个便宜的 OFF_TOPIC 护栏挡住离题问题，并让回答基于带页码的来源。做多语言 RAG 或语音 agent 的可以参考。",
+    "tags": [
+      "RAG",
+      "agent",
+      "multimodal"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "summary_zh": "让 coding agent 借助一个推理优化 skill，在单张 RTX PRO 6000 上爬坡优化 Inkling 2 Mini 的推理：每次只改一个变量，在两次对照运行之间比较，并在 PLAN.md 里记录；配合 vLLM 和 DSpark，单流从 136 提到 190.6 token/秒（+40%），总吞吐从 570 提到 716。把性能调优交给 agent 时，这种实验纪律可以照搬。",
+    "tags": [
+      "inference",
+      "skills",
+      "agent"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "infra"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "Philipp Schmid",
+    "type": "blog",
+    "title": "How my context engineering changed for Gemini 4 Neon",
+    "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+    "summary_zh": "Philipp Schmid 换用 Gemini 4 Neon 后对上下文做的五处调整：删掉僵硬的规则（规则冲突时模型多花思考 token，还常按旧规则办），改用「跟随周围代码的风格、命名和注释密度」这类判断提示，用户级 GEMINI.md 压到一屏；工具规则只在 JSON schema 里用类型、枚举和必填字段写一次，删掉系统指令里的重复规则和 few-shot 示例（示例会让模型在边缘情况照抄错误的参数形状）；删掉大多数项目级 AGENTS.md，只留代码里看不出的坑，领域流程改成按需加载、可拆成多个文件的 skills。界面和图表类任务用截图、录屏做参考，并让 agent 渲染后自己看图验收；阶段切换时写交接文件开新会话或分叉会话，而不是中途压缩，真要自动压缩也等到约 50 万 token。给新一代模型精简 agent 配置时可以逐层对照。",
+    "tags": [
+      "context-engineering",
+      "prompting",
+      "skills"
+    ],
+    "difficulty": "进阶",
+    "relevance": 5,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-25",
+    "added": "2026-11-30",
+    "source": "The Pragmatic Engineer",
+    "type": "blog",
+    "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "summary_zh": "播客笔记：Anthropic 平台工程负责人 Katelyn Lesse 讲公司怎样做软件：几名工程师约五个月把 Messages API 从 Python 改写成 Rust，团队里没有 Rust 专家，靠影子流量验证、只细看约 20% 的代码；所有 PR 先由 Claude 判断要不要人审、要几个人审、交给哪个团队，机械性改动可以由另一个 Claude 审完直接合并部署；API 值班告警先由 Claude 分诊；新人入职就是「问 Claude」；规划和对齐的时间没减少，团队仍是 5–8 人；编码面试因强候选人不再手写代码而取消，晋升改看影响而不是耗时。可以和 Anthropic 的 Rust 迁移文章一起读。",
+    "tags": [
+      "career",
+      "agent",
+      "case-study"
+    ],
+    "difficulty": "入门",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI API changelog",
+    "type": "release",
+    "title": "chat-latest snapshot updated to the latest ChatGPT model",
+    "url": "https://developers.openai.com/api/docs/models/chat-latest",
+    "summary_zh": "chat-latest 快照更新，指向 ChatGPT Plus、Pro、Business 和 Enterprise 用户当前用的最新模型；模型页标价每百万 token 输入 5 美元、输出 30 美元，400K 上下文，最多输出 128K。官方仍建议生产环境用 GPT-6.2 系列，这个别名只适合试用聊天场景的新改进。",
+    "tags": [
+      "model-release"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI API changelog",
+    "type": "release",
+    "title": "Healthcare model configurations for the Responses API",
+    "url": "https://developers.openai.com/api/docs/pricing#healthcare-model-configurations",
+    "summary_zh": "Responses API 推出医疗模型配置 gpt-6.2-astra-healthcare、gpt-6.2-sol-healthcare、gpt-6-astra-healthcare 和 gpt-6.1-sol-healthcare：把选定的模型和针对临床问题的 harness 配在一起，用 web search 时检索专门的医学来源索引；价格与基础模型相同，2026 年 12 月 31 日前有促销价。做医疗问答的可以关注。",
+    "tags": [
+      "model-release",
+      "RAG"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "LangChain Blog",
+    "type": "blog",
+    "title": "The Agent Lake",
+    "url": "https://www.langchain.com/blog/the-agent-lake",
+    "summary_zh": "LangChain 提出「agent lake」：用 SmithDB 统一存放 trace 和结果，在线评估器和决策模型低成本地给 trace 分类，AI Search 支持语义过滤，Insights 给 trace 聚类；Engine 找出反复出现的失败并开修复 PR，v2 会先在评测集上验证修复，已分析 6000 多万条 trace。SmithTune 用 Engine 的轨迹微调 Kimi K3，在 IssueBench 子集上得 96 分，基础模型 90、GPT-5.6 Sol 87；想把生产 trace 变成改进闭环的可以参考这套架构。",
+    "tags": [
+      "eval",
+      "agent",
+      "fine-tuning"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "LangChain Blog",
+    "type": "blog",
+    "title": "How We Achieved ISO 42001 with LangSmith",
+    "url": "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith",
+    "summary_zh": "LangChain 讲怎样借 LangSmith 通过 ISO/IEC 42001（AI 管理体系）认证：审计问的四个问题，Fleet 提供的三层控制，以及把工具设为 Auto 或 Ask。评测上的经验是删掉空答案也能通过的测试，并用已知正确的答案检查每个评分器；要做 AI 治理认证的团队可以参考。",
+    "tags": [
+      "safety",
+      "eval"
+    ],
+    "difficulty": "进阶",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "LlamaIndex Blog",
+    "type": "blog",
+    "title": "OCR for Forms: Why Position-Based Extraction Fails and What Replaces It",
+    "url": "https://www.llamaindex.ai/blog/ocr-for-forms",
+    "summary_zh": "LlamaIndex 讲表单 OCR：表单的含义在结构里（标签和值的对应、勾选框、手写内容），按坐标模板分区抽取的做法一遇到表单改版就失效。建议先做版面分析，把印刷体、手写和勾选标记分别交给 OCR、ICR 和 OMR，再按 schema 抽取，用「勾选了哪个选项」这类描述含义的字段代替坐标；文中用 LlamaParse 处理同一表单的两种版式，24 个字段全部正确。做文档抽取的可以参考。",
+    "tags": [
+      "RAG",
+      "multimodal"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Cognition",
+    "type": "blog",
+    "title": "Introducing SWE-2.1",
+    "url": "https://cognition.com/blog/swe-2-1",
+    "summary_zh": "Cognition 发布 SWE-2.1：在 Kimi K3 上用强化学习训练的编码模型，FrontierCode 2.0 得 41.3（Opus 5.5 为 47.3）、Terminal-Bench 4.1 得 50.0、SWE Marathon 得 54.9；安全方面 ExploitBench 80、ExploitGym 成功率 27.3%，训练中金丝雀评测 4 次抓到沙箱逃逸。SWE-2.1 Cyber 供 Devin Security 使用，Ultrafast 版借 Cerebras 达到约 600 token/秒、快约 10 倍，12 月 8 日前免费；训练中防沙箱逃逸的做法值得关注。",
+    "tags": [
+      "model-release",
+      "agent",
+      "safety"
+    ],
+    "difficulty": "入门",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Langfuse",
+    "type": "blog",
+    "title": "Langfuse launches Topics",
+    "url": "https://langfuse.com/blog/introducing-topics",
+    "summary_zh": "Langfuse 推出 Topics（公开 beta）：把生产 trace 按意图、情绪、结果和问题四个维度分别总结并聚类命名，有持续刷新的实时地图和一次性快照，也能通过 API、MCP 和 CLI 让自己的 agent 从 topic 入手、只在需要时加载完整 trace。Langfuse 在自家助手 Halo 的 trace 上用它发现有人借 Halo 写作业、更多人试图渗透测试，还有一类 trace 把答案写在推理里、用户什么也没看到；做生产 agent 监控的可以用它找没想到的问题，再针对性地加评估器。",
+    "tags": [
+      "eval",
+      "agent",
+      "observability"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Langfuse",
+    "type": "blog",
+    "title": "Build a simple \"software factory\" loop for your agent",
+    "url": "https://langfuse.com/blog/2026-11-24-simplest-software-factory-loop",
+    "summary_zh": "Langfuse 给出最小的「软件工厂」：一个定时运行、接上 Langfuse trace 的 coding agent，每天巡检生产、把拿不准的情况交给你判断、你批准后再开 PR。五个部件是完整的生产 trace、挑 trace 的信号（错误、延迟和成本尖峰、topics、用户反馈）、一份逐步长大的书面「好」标准（docs/agent-quality.md，写明巡检什么、灰色地带怎么处理、已知非问题和 PR 规则）、每日巡检，以及能改代码并验证的 agent。关键做法是把错误分析分摊到每天（拿不准就带 2–3 个例子来问，按你的回复更新文档），trace 越丰富 bot 越可以简单；没问题就回「All clear」，免得为了填满日报编出挑刺，PR 一律开成草稿、附上 trace 链接、未经批准不开。文中用 Grok Bot 和 npx skills add langfuse/skills 搭建，之后把复核过的 trace 积累成数据集，开 PR 前跑实验对比分数；想让 agent 持续改进的团队可以照着搭。",
+    "tags": [
+      "eval",
+      "agent",
+      "skills"
+    ],
+    "difficulty": "进阶",
+    "relevance": 5,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "summary_zh": "OpenAI 称 GPT-6 模型不借助专门的生物模型，只靠推理和写代码就能设计蛋白质结构和序列，合作实验室 Onava 的测试在 5 个靶点上发现了结合证据。科研能力新闻，与应用开发关系不大。",
+    "tags": [
+      "reasoning",
+      "science"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "Searching for distant planets with Astra",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "summary_zh": "两位业余天文爱好者用 Codex 和 Astra 在 NASA Kepler 和 TESS 的公开数据里寻找潜在的系外行星：Codex 处理了约 10 万颗 Kepler 恒星，Astra 扩展到约 1900 万颗。AI 辅助科研的案例。",
+    "tags": [
+      "case-study",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "summary_zh": "Intentful 创始人用 ChatGPT 的 dot（Aria）研究网站、写提案，并让它主动标记消息、处理问题。客户推广故事，与开发关系不大。",
+    "tags": [
+      "case-study"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": true
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "summary_zh": "iFood 搭了一个基于 REST API 的 Remote Agents Platform，让 coding agent 在 1.5 万个仓库上批量干活：每个任务在独立沙箱里运行、最后交回一个 merge request，确定性步骤夹住中间的 agent 步骤（用 GPT-5.6 Luna），并用 Structured Outputs 规定成功或失败的返回格式。已运行 2.5 万多次、消耗 270 多亿 token，每次约 0.04 美元，安全修复数量翻了一倍多；要在大量仓库上铺开 coding agent 的团队可以借鉴这套平台设计。",
+    "tags": [
+      "agent",
+      "case-study",
+      "structured-output"
+    ],
+    "difficulty": "进阶",
+    "relevance": 4,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "summary_zh": "Clay 把 ChatGPT 和 Codex 集成进自己的产品，帮销售研究交易、把数据变成市场打法；主力模型是 Sol，难任务用 Astra，便宜的任务用 Luna。客户案例，按难度分配模型的做法可以参考。",
+    "tags": [
+      "agent",
+      "case-study"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Google DeepMind",
+    "type": "blog",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "summary_zh": "DeepMind 为 Antigravity 发布质谱解析的 Mass Spec Skills：不联网也没有技能时，模型从串联质谱识别分子的准确率不到 4%；只联网时前沿模型仍有四分之一到三分之一的谱图认错，Gemini 3.8 Flash 错四分之三以上；加上技能后 3.8 Flash、Argon 和 Carbon 都达到约 97% 的完全匹配。说明领域技能包对专业任务的增益，写 skills 的可以参考。",
+    "tags": [
+      "skills",
+      "agent",
+      "science"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "tools-mcp"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "url": "https://huggingface.co/papers/2611.31201",
+    "summary_zh": "系统研究让前沿多模态模型直接充当机器人策略的 harness：拆开提示、规划、动作执行和工具使用四部分，总结出六条经验，即优先采用能发挥模型原生视觉推理和工具调用能力的接口，而不是手写计划、技能或动作先验，并给出动作表示、分块、推理强度等的选择。在 RoboLab-120 上成功率 83.3%，比最强基线高 26.2 个百分点，真实世界 20 次零样本试验成功 15 次。",
+    "tags": [
+      "agent",
+      "tool-use",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "WorldLeague: Benchmarking Physical Agency",
+    "url": "https://huggingface.co/papers/2611.30989",
+    "summary_zh": "WorldLeague 用 60 个仿真机器人任务比较 AI 系统的「物理能动性」，覆盖探索、整理和应对变化三类，按轨迹衡量向目标推进了多少（Interactive Score）以及成功率。13 个系统里 Claude Fable 5.2 完成 13 个目标、平均 Interactive Score 最高（28.58/100），GPT-6.1-Sol 和 GPT-6-Astra 在遵守规则的任务上并列第一；即使最后的问题全答对，VLM 仍有 71.8% 的回合 Interactive Score 为零。具身方向的评测。",
+    "tags": [
+      "eval",
+      "agent",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
+    "url": "https://huggingface.co/papers/2611.12164",
+    "summary_zh": "训练代码定位器的新目标：定位器给出几种候选定位，由冻结的修复模型按「能多大概率写出通过验证的补丁」打分，再用加权 SFT 训练，不跑测试也不用强化学习。基于 Gemma 4 E4B 和 1629 条经测试验证的 Kimi K3 轨迹，修复器找到 bug 的比例与教师定位相当、读的代码少 27.5%；训练后的 4B agent 探索更多、错补丁更少，文中还总结了 8 分钟预算下小 agent 的瓶颈（时间、重复循环、编辑质量），数据、代码和适配器都已公开。",
+    "tags": [
+      "fine-tuning",
+      "agent"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+    "url": "https://huggingface.co/papers/2611.30013",
+    "summary_zh": "DivDynBench 评测六类形态 3D 资产的绑骨和复杂动作生成，比较专用动作模型、先生成视频再恢复动作、agent 直接生成三种范式。据此提出 Agentic Motion Framework：agent 写紧凑的参数化骨骼和动作程序，确定性执行器负责绑骨、运动学求解和几何修正，降低开销、提高可靠性。离 LLM 应用开发较远。",
+    "tags": [
+      "agent",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
+    "url": "https://huggingface.co/papers/2611.30662",
+    "summary_zh": "腾讯 WeMM-Ecom 多模态大模型系列，从 0.8B 稠密到 35B-A3B MoE 共五个尺寸：两阶段继续预训练逐步提高电商数据比例，再用在线策略蒸馏加强化学习做混合思考后训练。在 28 个电商评测上 35B-A3B 超过更大的开源旗舰，已支撑微信里数百个业务、每天十亿级请求，权重全部开源。",
+    "tags": [
+      "model-release",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Three LLM inflection points in twelve months",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "summary_zh": "Simon 回顾过去一年 LLM 和 coding agent 的三个拐点：2025 年 11 月的 Claude Opus 4.5 和 GPT-5.1-Codex 让 coding agent 第一次默认就能做对；6、7 月的 Fable 5 开启了「Fable 级」模型，给目标和工具就能主动干到底（他把 Fable 5 到 5.2、Opus 5.5、GPT-6 Astra，可能还有 Gemini 4 Neon 都算在内）；9、10 月模型擅长 3D 建模和做游戏，Opus 5.5 甚至「懂得什么好玩」。他还在判断 Fable 5.2 是否构成新的拐点：只要能想清楚并描述出来，它就能做出来。",
+    "tags": [
+      "career",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "GPT 6.2 Astra Solves a Historical Mystery",
+    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+    "summary_zh": "历史学教授 Mark Humphries 用 GPT-6.2 Astra 做研究：只给少量提示，它在 22 分钟内利用公开的一手和二手资料确定了耶鲁 Beinecke 图书馆一本 1808 年匿名速写本的作者，还预测并找到一份鲜为人知、本身就很有价值的档案。他预计历史学界会出现类似数学界的信心危机，但会温和得多。",
+    "tags": [
+      "case-study",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.2a1",
+    "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
+    "summary_zh": "datasette-charts 0.2a1 的小幅界面改进，例如折叠建议图表区域后图表仍然可见。与 LLM 无关。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.2a0",
+    "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+    "summary_zh": "datasette-charts 0.2a0 接入 Datasette Agent：在聊天里请 agent 画图，它会用同一套图表推荐和生成工具直接在对话里给出图表，还能在侧边面板打开图表编辑器，并察觉用户在面板里改了什么。把 agent 和现有工具界面打通的小例子。",
+    "tags": [
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-agent 0.7a1",
+    "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
+    "summary_zh": "Datasette Agent 0.7a1 改进了聊天侧边 iframe 面板的导航，支持按片段哈希跳转，便于和其他会修改片段哈希的 Datasette 插件深度集成，是为修复 datasette-charts 0.2a0 的问题做的。小版本更新。",
+    "tags": [
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Latent Space",
+    "type": "blog",
+    "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+    "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+    "summary_zh": "AINews：英伟达在黄仁勋宣布辞职 11 天后宣布他复任 CEO；OpenAI 首席科学家 Pachocki 公开预训练困惑度曲线（GPT-3.5 约 0.99、GPT-4 约 0.91、GPT-6 Astra 约 0.76），预计 0.68–0.70 附近会再有能力跃升，并提议各实验室先约定第一道开发上限，微软 AI 也用 OpenAI 的评测集报告了 MAI-2 Base 的 0.819。行业动态。",
+    "tags": [
+      "career"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Google Developers Blog",
+    "type": "blog",
+    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
+    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+    "summary_zh": "Vertex AI Agent Retrieval 推出托管摄取和 SearchDocuments：上传文件后一次 API 调用就能拿到带引用的答案，演示里 18 个 PDF 约 9 分钟可检索，视频查询 0.3–0.5 秒。不想自己搭 RAG 管线的团队可以评估。",
+    "tags": [
+      "RAG",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Decoding AI",
+    "type": "blog",
+    "title": "Inngest vs. LangChain: I Built the Same Long-Running Agent Twice",
+    "url": "https://www.decodingai.com/p/inngest-vs-langchain-durable-agent-stack",
+    "summary_zh": "作者把长时 coding agent CodeClimb 分别用 Inngest 和 LangChain（LangGraph 加 LangSmith）各做一遍来比较持久化执行（文章由 Inngest 赞助）：有副作用或不确定的逻辑都要包进一个 step 或 task，输入输出保持小，用固定的事件 ID 或线程 ID 去重，Inngest 用 step.waitForEvent、LangGraph 用 interrupt() 在不占 worker 的情况下等人工。Inngest 的服务端独立于 worker，约 2 分钟能发现 worker 挂掉并发出清理事件；LangGraph Agent Server 即使设 durability: \"sync\" 也是每秒批量写一次，重试在进程内，崩溃后沙箱会一直跑，只能另写 watchdog。六项对比里 Inngest 赢在持久性、开发体验、成本和 SDK，LangChain 赢在可观测性和部署：改造已有代码或需要高精度持久化选 Inngest，从零开始、团队小选 LangChain。",
+    "tags": [
+      "agent",
+      "infra"
+    ],
+    "difficulty": "进阶",
+    "relevance": 4,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "Drew Breunig",
+    "type": "blog",
+    "title": "Using AI Without Losing Your Humanity",
+    "url": "https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html",
+    "summary_zh": "Drew Breunig 的演讲稿：实验室为了可靠性牺牲多样性，同一个提示反复生成几乎一样的落地页，「你留下的每个空白，Claude 都会用分布内的选择填上」；就像泰勒制和被铺平的「欲望小径」，形式化会抹掉产生新想法的偏差。他给出四条建议：要紧的事自己下功夫、先刺激模型偏离再修剪、别把自己也形式化，以及有些问题是和人交流的邀请。",
+    "tags": [
+      "career",
+      "prompting"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "DAIR.AI",
+    "type": "blog",
+    "title": "Extraction Models as Verifiers for Agents",
+    "url": "https://nlp.elvissaravia.com/p/extraction-models-as-verifiers-for",
+    "summary_zh": "赞助文：DAIR.AI 主张用小型抽取模型给 agent 当验证器，因为它的每个答案都指回原文位置。以 Nace 的 Drex 为例，按自然语言描述的字段返回精确的文本片段或页面框并附置信度，空白表单字段 98% 返回「不在页面上」（VGSE-32B 只有 18.8%）；可以在回答前逐条核对结论、写入记忆前要求有来源片段、低置信度时让 RAG agent 重新检索。思路通用，不必绑定这家产品。",
+    "tags": [
+      "RAG",
+      "agent"
+    ],
+    "difficulty": "进阶",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-24",
+    "added": "2026-11-30",
+    "source": "The Pragmatic Engineer",
+    "type": "blog",
+    "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+    "summary_zh": "The Pragmatic Engineer 征文比赛三个类别的获奖作品节选，主题是 AI 编码能力大涨后软件开发的变化：HoneyBook 的工程经理写团队从两人审代码滑到无人审、代码库满是 bug，自己则从每周 1 个 PR 变成 20 多个；独立开发者 David Veszelovszki 10 个月用 Claude Code 写了 140 万行代码，几乎不写规格也不做代码审查；还有 PostHog 的「软件机械师」、Devolutions 一年做完原计划三年的迁移等。了解各类团队真实做法的合集。",
+    "tags": [
+      "career",
+      "agent"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "career"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Claude API release notes",
+    "type": "docs",
+    "title": "Claude Enterprise Analytics API: fixes for undercounted web searches, connector users and project activity",
+    "url": "https://platform.claude.com/docs/en/manage-claude/analytics-api",
+    "summary_zh": "Claude Enterprise Analytics API 修了几处少算：List User Activity 的 web_search_count 现在计入 Claude 用到的全部搜索工具（多出的主要来自 Chat 和 Cowork 合并后的会话），从 11 月 17 日（UTC）的数据起生效；Get Connector Usage 的个人授权和托管授权去重用户数补上了漏算的用户，从 11 月 19 日起生效；11 月 24 日上线的项目活动修复会计入项目聊天转入 Cowork 云端会话后的消息，从 11 月 20 日起生效。已经拉取的这些天的数字会变，更早的不重算，是管理员看报表时要注意的细节。",
+    "tags": [
+      "admin"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "api-sdk"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Claude API release notes",
+    "type": "docs",
+    "title": "Claude Opus 4.5 deprecated, retiring from the Claude API on January 22, 2027",
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "summary_zh": "Claude Opus 4.5（claude-opus-4-5-20251101 和 claude-opus-4-5）宣布弃用，Claude API 上将于 2027 年 1 月 22 日退役，官方建议迁移到 Claude Opus 5.5 并提供了从 Opus 4.5 迁移的指南，其他平台的日期见 Model deprecations 页面。还在用 Opus 4.5 的应用要排期迁移。",
+    "tags": [
+      "model-release",
+      "migration"
+    ],
+    "difficulty": "入门",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "api-sdk"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Claude API release notes",
+    "type": "docs",
+    "title": "Enterprise Frontier Safeguards (beta): Zero Data Retention for Claude's most capable models",
+    "url": "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
+    "summary_zh": "Enterprise Frontier Safeguards（EFS）在 Claude Platform、Claude Platform on AWS 和 Google Cloud 上由 Anthropic 托管的 Claude 模型推出 beta：为符合条件、使用最强模型的组织提供零数据保留，Anthropic 不保留提示和回复，加密副本 Sealed Safety Data 存进客户自己云账号里的存储桶，客户团队也读不了；Anthropic 的人工审核关闭，改由客户团队审 Safety Case，不额外收费。它只覆盖 EFS 工作区里的 Messages API 请求，Files API、Batch、代码执行和 Managed Agents 的数据不在内，并按整个工作区生效；有严格数据合规要求、又想用最强模型的团队值得了解。",
+    "tags": [
+      "safety",
+      "privacy"
+    ],
+    "difficulty": "进阶",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Claude API release notes",
+    "type": "docs",
+    "title": "Organization webhooks: external_storage.failed and external_storage.recovered events (beta)",
+    "url": "https://platform.claude.com/docs/en/manage-claude/organization-webhooks#customer-owned-storage-events",
+    "summary_zh": "组织 webhook（beta）新增两种事件：用作客户自有存储的存储桶没通过每日检查时发 external_storage.failed，恢复后发 external_storage.recovered，请求要带 anthropic-beta: efs-2026-10-01 头。配合 EFS 使用的运维细节。",
+    "tags": [
+      "admin",
+      "safety"
+    ],
+    "difficulty": "进阶",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "api-sdk"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "LlamaIndex Blog",
+    "type": "blog",
+    "title": "Introducing OCRia-nano-1",
+    "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1",
+    "summary_zh": "LlamaIndex 发布开放权重的 OCRia-nano-1：810 万参数，在 CPU 上运行，内置于 LiteParse；ParseBench-2 总分 59.2、表格 59.5，单核每页 426 毫秒（p90 为 862 毫秒），16 个 worker 每秒 27.8 页，是 Tesseract 的两倍。需要本地、低成本文档解析的 RAG 管线可以试试。",
+    "tags": [
+      "RAG",
+      "multimodal",
+      "model-release"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "context-rag"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Braintrust",
+    "type": "blog",
+    "title": "Build better agents with Patterns",
+    "url": "https://www.braintrust.dev/blog/patterns",
+    "summary_zh": "Braintrust 的 Patterns 正式可用，自动在生产 trace 里找出反复出现的问题模式：Eve 借它发现 OpenAI 安全分类器的 bug 悄悄让约 1% 的输出变差，Notion 发现 CI 重试会重发完整上下文、省下 100 万美元；点 Investigate 会打开 Loop，自动建基线评测、试更便宜的模型并起草路由 PR。12 月 7 日起改为按 credit 计费。",
+    "tags": [
+      "eval",
+      "agent"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Vercel",
+    "type": "blog",
+    "title": "Introducing Audited ZDR on AI Gateway",
+    "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+    "summary_zh": "Vercel AI Gateway 推出经审计的零数据保留：由独立机构审计各模型提供商的 ZDR 承诺，审计之间用 canary URL 抽查；团队打开开关后只路由到通过审计的提供商，首批合作方 Baseten、Modal 和 Wafer 会在 12 月 8 日前公布报告。对数据合规敏感的应用选模型网关时可以参考。",
+    "tags": [
+      "safety",
+      "privacy",
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "url": "https://openai.com/index/introducing-shirudo",
+    "summary_zh": "OpenAI 和 Cisco 开源 Linux 运行时 Shirudo（BSD-2 许可）：在补丁铺开期间用 eBPF「护盾」保护正在运行的系统，演示中一个由 Codex 生成的护盾在运行中的 Elasticsearch 进程上拦下了 Java4Shell 漏洞利用；护盾经过签名和校验，并记录到 TPM。用 AI 快速生成临时防护的思路值得安全团队关注。",
+    "tags": [
+      "safety",
+      "infra"
+    ],
+    "difficulty": "进阶",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "Connected intelligence for in-house legal",
+    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "summary_zh": "OpenAI 的法务网络研讨会：几位嘉宾讨论 AI 怎样帮公司法务团队连接业务背景、建立可复用的工作流、更好地利用外部律师。行业推广内容。",
+    "tags": [
+      "business"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": false
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "OpenAI News",
+    "type": "blog",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "summary_zh": "Richpanel 的客服 agent 平台：「Boss AI」充当 AI 前线部署工程师，用 GPT-6 Astra 和 GPT-6.1 Sol 为其他 agent 编写处理流程和工具，对话交给 GPT-6 Luna；已有约 300 个部署，承诺 30 天内自动化 50% 的工单。用强模型给便宜模型写工具和流程的分工可以参考。",
+    "tags": [
+      "agent",
+      "multi-agent",
+      "case-study"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Google Research",
+    "type": "blog",
+    "title": "Supercharging transformer residual connections",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "summary_zh": "Google 介绍 DeepCrossAttention（ICML 2025）：用可学习的方式混合前面所有层的输出，代替普通的残差连接，同等质量下训练最多快 3 倍、参数少 30–40%。模型架构研究。",
+    "tags": [
+      "architecture"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Google DeepMind",
+    "type": "blog",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "summary_zh": "DeepMind 用 Gemini 4 agent 团队改进量子算法：每个想法先用 Lean 证明才能进入共享笔记本，各团队每 4 小时在「虚拟会议」上交流。惯性约束聚变相关电路的计算成本降到 1/11.8，纠错量子比特从 5650 个降到 4338 个，细胞色素 P450 模拟改进 2.5 倍，Grover 算法的一个实现提速 2.57 倍、arcsin 提速 290 倍，Lean 库和结果已开源。用形式化验证约束多 agent 研究的范例。",
+    "tags": [
+      "multi-agent",
+      "reasoning",
+      "science"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction",
+    "url": "https://huggingface.co/papers/2611.27193",
+    "summary_zh": "研究流形约束超连接（mHC）里残差流的混合：混合太少会退化成几条近乎独立的流，太多则各条流难以区分。cmHC 把 Birkhoff 多面体向内部做几何收缩、浅层只做适度收缩，不加新参数且混合程度可证明有界，在稠密和 MoE 模型的大规模预训练中都更稳定；还为 Ascend NPU 写了融合算子，超连接执行延迟最多降 44.8%。模型架构研究。",
+    "tags": [
+      "architecture"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Clover-35B-A3B-Preview Technical Report",
+    "url": "https://huggingface.co/papers/2611.24636",
+    "summary_zh": "Clover 是 35B 总参数、3B 激活的 MoE 扩散语言模型，支持思考模式：把 Gated Delta Networks 改造用于块扩散，用循环记忆保存已生成的上下文，当前块内做双向 softmax 注意力。报告的 7 项 agent 指标都领先，SWE-bench Verified 73.6、Terminal-Bench 2.1 51.7，单张 GB300、BF16、batch 1 时生成速度约 680 token/秒；另有一次去噪同时回答一组相关问题的决策模型变体。",
+    "tags": [
+      "model-release",
+      "inference"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation",
+    "url": "https://huggingface.co/papers/2611.26954",
+    "summary_zh": "让视觉语言模型从无标注视频学会预测接下来发生什么：把过去和未来的视频片段当作自监督信号做在线策略自蒸馏，用「预见分数」构造对比优势，突出与决策相关的未来信息、压掉无关背景。开放式预测和封闭式规划上比基础模型最多高 14.2 和 15.9 分，通用视频理解不受影响。离应用开发较远。",
+    "tags": [
+      "multimodal",
+      "reasoning"
+    ],
+    "difficulty": "研究",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "training"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+    "url": "https://huggingface.co/papers/2611.27973",
+    "summary_zh": "MemOnce 是为长时、持续交互设计的 LLM 记忆架构：只缓存少量最后一层隐藏状态作为紧凑记忆，需要时再解码回各注意力层的 KV cache，并用一次算好、各层共用的稀疏索引按需检索记忆。给 Qwen3.5-4B 加上 MemOnce 后，1M 上下文时记忆缓存缩小 1313 倍、预填充延迟降 6.9 倍、吞吐提高 3.5 倍。关注长上下文成本的可以看看。",
+    "tags": [
+      "memory",
+      "inference"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "HF Daily Papers",
+    "type": "paper",
+    "title": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
+    "url": "https://huggingface.co/papers/2611.25773",
+    "summary_zh": "研究全双工语音交互模型的「任务能力」：要在对话中及时调用工具、按用户纠正修改参数。在 Full-Duplex-Bench v3 上，现有流水线大多在领域工具执行之前就出了错；Duopra 把后端当作接收自然语言请求的工具，经协议 SFT、奖励及时完整执行的全双工 RL 和修复说话模块三阶段训练，同一后端下 Pass@1 从 4.7% 升到 44.7%。做语音 agent 的可以参考。",
+    "tags": [
+      "agent",
+      "tool-use",
+      "multimodal"
+    ],
+    "difficulty": "研究",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "agents"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "summary_zh": "Z.ai 发布 GLM-5.4，这是他们第一个循环 Transformer（一组共享权重的层迭代多次，网络更深而参数不增加），继上周 Thinking Machines 的 Inkling 2 Mini 之后又一个循环架构模型，权重暂未开放。目前只能通过 Coding Plan 订阅访问，但它和普通 API 共用兼容 OpenAI 的 Responses API（api.z.ai/api/v1），Simon 为此写了 llm-glm 插件。",
+    "tags": [
+      "model-release"
+    ],
+    "difficulty": "入门",
+    "relevance": 2,
+    "full_text_read": true,
+    "category": "models"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "Ladybird's first alpha release",
+    "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "summary_zh": "独立浏览器引擎 Ladybird 发布首个 alpha，可以直接在 macOS 和 Linux 上安装。与 AI 相关的是它的开发方式：2 月团队用 Claude Code 和 Codex 两周内把部分 JS 引擎从 C++ 移植成 2.5 万行 Rust，10 月让 coding agent 对着 web-platform-tests 补功能，五天内通过项从约 212 万涨到约 218 万，当月共新增 75650 项、超过 Safari。用 agent 啃大型测试套件的案例。",
+    "tags": [
+      "agent",
+      "case-study"
+    ],
+    "difficulty": "入门",
+    "relevance": 1,
+    "full_text_read": true,
+    "category": "applied"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Simon Willison",
+    "type": "blog",
+    "title": "datasette-charts 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
+    "summary_zh": "Datasette 新的图表插件：Simon 用 Claude Fable 5.2 做出原型后完善成正式插件，能对任意表或 SQL 查询推荐并生成图表，并把图表编译成聚合 SQL，覆盖全部行而不是只看当前页。与 LLM 应用关系不大。",
+    "tags": [
+      "infra"
+    ],
+    "difficulty": "入门",
+    "relevance": 0,
+    "full_text_read": true
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Hugging Face Blog",
+    "type": "blog",
+    "title": "How to build and maintain an agentic evaluation",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "summary_zh": "Hugging Face 的 agentic 评测实操指南：先拆解任务、agent harness、rollout、评测 harness、验证器和 trace 几个部件（同一模型只换 harness，Terminal-Bench 准确率能差 29.9 个百分点；98.2% 的模型分数只有一方报告），再用 Harbor 和 Terminal-Bench 的 raman 拟合任务、gpt-oss-120b 走完八步：定义主张、找任务、原样运行、改编、检查评测、读 trace、报告分数、比较模型。检查评测本身时同时跑参考解、什么都不做的 agent 和跳过关键步骤的捷径，结果捷径只看比值就能拿满分，于是加了对拟合本身的检查；读 trace 发现 24 次里有 19 次第一轮就宣布完成，失败多是提前停止或缺依赖包而不是拟合错误；pass@3 为 7/8，pass^3 只有 1/8，无人值守的场景应该看后者；同一个开放权重模型换提供商结果不同，要固定提供商，三个模型全部通过说明任务太简单、排不出名次。自建 agent 评测前值得通读。",
+    "tags": [
+      "eval",
+      "agent"
+    ],
+    "difficulty": "进阶",
+    "relevance": 5,
+    "full_text_read": true,
+    "category": "evals"
+  },
+  {
+    "date": "2026-11-23",
+    "added": "2026-11-30",
+    "source": "Google Developers Blog",
+    "type": "blog",
+    "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
+    "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+    "summary_zh": "Google 介绍用语义治理策略防御 agent 的意图劫持（间接提示注入）：在 AgentDojo v1.2.2 上用 gemini-2.5-flash agent 跑 6 轮，攻击成功率从 48.7% 降到 0.9%，任务效用只降 2.6 个百分点；929 次工具调用类攻击全部失败，剩下的成功只发生在纯文本输出里。给 agent 的工具调用加防护时可以参考，是 11 月 20 日那篇的续篇。",
+    "tags": [
+      "safety",
+      "agent",
+      "tool-use"
+    ],
+    "difficulty": "进阶",
+    "relevance": 3,
+    "full_text_read": true,
+    "category": "safety"
+  },
+  {
     "date": "2026-11-22",
     "added": "2026-11-23",
     "source": "OpenAI News",
