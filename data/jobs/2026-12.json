@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-07",
+  "note": "12 月 7 日的定时任务里用 curl（Chrome UA）读取，共 23 次请求：列表 7 次、职位页 16 份（Databricks 的 Associate Forward Deployed Engineer 读了，但偏数据平台、没收）。这次用 curl 直接读 Greenhouse 的 /jobs 接口，拿到的是完整列表、没有截断（Anthropic 666 个、Databricks 845 个、Stripe 751 个、Scale AI 160 个职位），Anthropic 的 Applied AI 部门列表也读了；职位名、地点、日期和链接都以单个职位接口为准。只收在美国的职位：Anthropic、Scale AI、Databricks 在伦敦、巴黎、慕尼黑、东京、科威特城等地的同类职位没收；11 月快照里已有链接的职位不再收。Databricks 的 Staff Forward Deployed Engineer 地点写的是 USCA（美国和加拿大）；MSPilot 和 Cozmo AI 的地点含美国城市，也列了海外地点。YC 职位页没有发布日期。Wellfound 的日期按页面上的「2 weeks ago」「Reposted: 4 days ago」「3 weeks ago」从 12 月 7 日倒推，是近似值，TestSprite 的是重新发布的日期；Socure 的职位名按 Wellfound 写作 AI Engineer，正文里叫 Staff AI Engineer。LinkedIn 职位页 robots_disallowed，没读。",
+  "postings": [
+    {
+      "company": "Anthropic",
+      "title": "Applied AI Engineer, Commercial",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+      "posted": "2026-11-18",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "take their hardest agent builds from idea to production"
+        },
+        {
+          "category": "agents",
+          "phrase": "multi-agent systems on the Agent SDK"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "MCP servers for common business systems"
+        },
+        {
+          "category": "evals",
+          "phrase": "develop custom evaluation frameworks"
+        },
+        {
+          "category": "evals",
+          "phrase": "evaluation suites that become the customer's acceptance criteria"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Claude Code running across the software development lifecycle"
+        },
+        {
+          "category": "applied",
+          "phrase": "build sprints, pair programming, and architecture reviews"
+        },
+        {
+          "category": "infra",
+          "phrase": "cost and latency at scale"
+        },
+        {
+          "category": "models",
+          "phrase": "model migrations"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "context engineering"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "work in a real codebase in Python or TypeScript"
+        },
+        {
+          "category": "career",
+          "phrase": "4+ years of technical experience"
+        }
+      ]
+    },
+    {
+      "company": "Anthropic",
+      "title": "Staff Forward Deployed Engineer, Life Sciences",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5495262008",
+      "posted": "2026-12-01",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "evals",
+          "phrase": "evaluations of Claude's scientific work"
+        },
+        {
+          "category": "applied",
+          "phrase": "Lead discovery and advisory engagements independently"
+        },
+        {
+          "category": "applied",
+          "phrase": "deliver production systems the customer can operate"
+        },
+        {
+          "category": "agents",
+          "phrase": "build production applications and agent components with Claude"
+        },
+        {
+          "category": "applied",
+          "phrase": "Identify and codify repeatable deployment patterns"
+        },
+        {
+          "category": "agents",
+          "phrase": "Hands-on experience with LLMs and agents is expected"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "everyday use of AI coding tools"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "proficiency in Python"
+        },
+        {
+          "category": "safety",
+          "phrase": "identity and access, and compliance requirements"
+        },
+        {
+          "category": "career",
+          "phrase": "Travel frequently (25%) to customer sites"
+        },
+        {
+          "category": "career",
+          "phrase": "A background in biology, chemistry or a related life science"
+        }
+      ]
+    },
+    {
+      "company": "Anthropic",
+      "title": "Applied AI Engineer, Public Sector",
+      "location": "Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
+      "posted": "2026-10-06",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "api-sdk",
+          "phrase": "build with Claude Code, the Claude API"
+        },
+        {
+          "category": "applied",
+          "phrase": "developing customized pilots, prototypes, and evaluation suites"
+        },
+        {
+          "category": "evals",
+          "phrase": "evaluation frameworks to measure Claude's performance"
+        },
+        {
+          "category": "applied",
+          "phrase": "Lead hands-on technical workshops and code reviews"
+        },
+        {
+          "category": "models",
+          "phrase": "latest developments in LLM capabilities"
+        },
+        {
+          "category": "prompting",
+          "phrase": "advanced prompt engineering"
+        },
+        {
+          "category": "agents",
+          "phrase": "agent development and frameworks"
+        },
+        {
+          "category": "evals",
+          "phrase": "transcript analysis"
+        },
+        {
+          "category": "safety",
+          "phrase": "deploying and operating software in air-gapped or classified environments"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "proficiency in Python or TypeScript"
+        },
+        {
+          "category": "career",
+          "phrase": "Active TS/SCI clearance with Polygraph"
+        }
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Frontier Agents Engineer (Forward Deployed Engineering)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4694861005",
+      "posted": "2026-05-15",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "Design scalable agent architectures"
+        },
+        {
+          "category": "agents",
+          "phrase": "Develop agent runtimes, orchestration frameworks, context pipelines"
+        },
+        {
+          "category": "agents",
+          "phrase": "Design human-in-the-loop workflows"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "allow AI agents to safely interact with customer systems"
+        },
+        {
+          "category": "evals",
+          "phrase": "Deploy evaluation harnesses using offline benchmarks"
+        },
+        {
+          "category": "evals",
+          "phrase": "golden datasets, regression suites, and LLM-as-a-Judge"
+        },
+        {
+          "category": "evals",
+          "phrase": "Implement tracing, observability, monitoring, guardrails"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "retrieval systems, tool use, memory, and context engineering"
+        },
+        {
+          "category": "applied",
+          "phrase": "Translate ambiguous customer problems into scalable production AI architectures"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Strong Python programming skills"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Docker, Kubernetes, Infrastructure as Code, and CI/CD"
+        },
+        {
+          "category": "career",
+          "phrase": "4+ years of software engineering experience"
+        }
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Senior Software Engineer, Agent Oversight",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4714509005",
+      "posted": "2026-07-14",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "evals",
+          "phrase": "deploying, monitoring, and evaluating agentic applications in production"
+        },
+        {
+          "category": "evals",
+          "phrase": "capture agent telemetry, evaluation signals, and performance metrics"
+        },
+        {
+          "category": "evals",
+          "phrase": "observability tooling, evaluation harnesses"
+        },
+        {
+          "category": "evals",
+          "phrase": "the tradeoffs between offline evals and live customer behavior"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "prompt/tool-calling workflows"
+        },
+        {
+          "category": "agents",
+          "phrase": "tool use, planning, multi-agent orchestration"
+        },
+        {
+          "category": "infra",
+          "phrase": "MLOps, feature stores, model serving, or experiment infrastructure"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "backend/distributed systems, APIs, and data pipeline design"
+        },
+        {
+          "category": "career",
+          "phrase": "4+ years of professional software engineering experience"
+        }
+      ]
+    },
+    {
+      "company": "Databricks",
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "location": "Maryland; Virginia; Washington, D.C.",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8760167002",
+      "posted": "2026-08-28",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "applied",
+          "phrase": "Develop cutting-edge GenAI solutions"
+        },
+        {
+          "category": "applied",
+          "phrase": "Own production rollouts of consumer and internally facing GenAI applications"
+        },
+        {
+          "category": "applied",
+          "phrase": "Serve as a trusted technical advisor to customers"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "Experience building GenAI applications, including RAG"
+        },
+        {
+          "category": "agents",
+          "phrase": "multi-agent systems"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "HuggingFace, LangChain, and DSPy"
+        },
+        {
+          "category": "evals",
+          "phrase": "deploying production-grade GenAI applications, including evaluation and optimizations"
+        },
+        {
+          "category": "infra",
+          "phrase": "production-grade machine learning deployments on AWS, Azure, or GCP"
+        },
+        {
+          "category": "career",
+          "phrase": "Graduate degree in a quantitative discipline"
+        },
+        {
+          "category": "career",
+          "phrase": "Willing to travel once every 4-8 weeks"
+        }
+      ]
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Staff Software Engineer, Agentic Applications",
+      "location": "Mountain View, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
+      "posted": "2026-11-02",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "Build production agents that sellers and Deal Desk trust"
+        },
+        {
+          "category": "evals",
+          "phrase": "offline eval suites, LLM-as-judge and human-labeled benchmarks"
+        },
+        {
+          "category": "evals",
+          "phrase": "behavioral regression testing in CI/CD"
+        },
+        {
+          "category": "agents",
+          "phrase": "Design human-in-the-loop controls for revenue-critical decisions"
+        },
+        {
+          "category": "safety",
+          "phrase": "audit logging, and policy guardrails"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "Treat systems of record as agent tools"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "tool-calling and MCP-style interfaces"
+        },
+        {
+          "category": "agents",
+          "phrase": "orchestration, memory, retrieval, tool use, multi-agent coordination"
+        },
+        {
+          "category": "agents",
+          "phrase": "multi-agent orchestration (LangGraph, OpenAI Agents SDK, DSPy or equivalent)"
+        },
+        {
+          "category": "evals",
+          "phrase": "evaluation frameworks for generative outputs"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "modern web frameworks (React/TypeScript)"
+        },
+        {
+          "category": "career",
+          "phrase": "12+ years of software engineering experience"
+        }
+      ]
+    },
+    {
+      "company": "Databricks",
+      "title": "Staff Forward Deployed Engineer",
+      "location": "USCA",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002",
+      "posted": "2026-11-05",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "applied",
+          "phrase": "build and productionize solutions to their data & AI challenges"
+        },
+        {
+          "category": "applied",
+          "phrase": "big data and AI applications"
+        },
+        {
+          "category": "applied",
+          "phrase": "Guide customers on architecture and design"
+        },
+        {
+          "category": "applied",
+          "phrase": "Embed with customer teams"
+        },
+        {
+          "category": "applied",
+          "phrase": "Contribute accelerators, frameworks, and best practices"
+        },
+        {
+          "category": "infra",
+          "phrase": "experience with MLOps, ML/AI models and AI APIs"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Experience with two or more common Cloud ecosystems"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Python, Scala, JavaScript/TypeScript, and modern frameworks"
+        },
+        {
+          "category": "career",
+          "phrase": "7+ years experience in software engineering, AI, or data platforms"
+        },
+        {
+          "category": "career",
+          "phrase": "technical project delivery at the Director level or above"
+        }
+      ]
+    },
+    {
+      "company": "Stripe",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=8406140",
+      "posted": "2026-11-20",
+      "via": "Greenhouse",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "Build custom tools, agents, automations, and skills"
+        },
+        {
+          "category": "agents",
+          "phrase": "designing, building, and overseeing autonomous, multi-agent workflows"
+        },
+        {
+          "category": "agents",
+          "phrase": "building and deploying AI-powered agents, tools, automations, or workflows"
+        },
+        {
+          "category": "applied",
+          "phrase": "Identify and document the highest-leverage workflow transformations"
+        },
+        {
+          "category": "applied",
+          "phrase": "Teach marketers to build and iterate on their own tools"
+        },
+        {
+          "category": "applied",
+          "phrase": "systematically scale what works"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Proficiency with AI development tools and platforms"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Claude Code, Codex, custom agent frameworks"
+        },
+        {
+          "category": "career",
+          "phrase": "explain technical concepts clearly to non-technical audiences"
+        },
+        {
+          "category": "career",
+          "phrase": "Track record of coaching, teaching, or enabling others"
+        },
+        {
+          "category": "career",
+          "phrase": "5+ years of professional experience"
+        }
+      ]
+    },
+    {
+      "company": "Arketa",
+      "title": "Senior Software Engineer - AI & Platform",
+      "location": "New York, NY, US",
+      "url": "https://www.ycombinator.com/companies/arketa/jobs/YqbQ3Ye-senior-software-engineer-ai-platform",
+      "posted": "",
+      "via": "YC",
+      "skills": [
+        {
+          "category": "applied",
+          "phrase": "Build AI products that let studio operators automate their operations"
+        },
+        {
+          "category": "applied",
+          "phrase": "shipped customer-facing AI functionality that real studios are using"
+        },
+        {
+          "category": "agents",
+          "phrase": "Build and improve agentic loops"
+        },
+        {
+          "category": "agents",
+          "phrase": "Experience building agentic workflows, evals, or automation"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "TypeScript, Node, NestJS, React, Postgres"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "You use AI tooling heavily in your daily work"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "observability, alerting, debugging live issues"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Meaningful contributions to a migration or large-scale refactor"
+        },
+        {
+          "category": "career",
+          "phrase": "5+ years of software engineering experience"
+        }
+      ]
+    },
+    {
+      "company": "MSPilot",
+      "title": "Forward Deployed Engineer",
+      "location": "Lviv, Lviv Oblast, UA / Kraków, Lesser Poland Voivodeship, PL / San Francisco, CA, US / Remote",
+      "url": "https://www.ycombinator.com/companies/mspilot/jobs/36UjX0m-forward-deployed-engineer",
+      "posted": "",
+      "via": "YC",
+      "skills": [
+        {
+          "category": "tools-mcp",
+          "phrase": "Build and tune AI agents and MCP connectors"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "MCP (Model Context Protocol) experience is a strong plus"
+        },
+        {
+          "category": "agents",
+          "phrase": "building agents or tool integrations"
+        },
+        {
+          "category": "applied",
+          "phrase": "a precise problem statement, a plan, and a shipped change"
+        },
+        {
+          "category": "applied",
+          "phrase": "turn one-off solutions into platform features, templates, and documentation"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Hands-on experience with LLM APIs"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Daily user of agentic coding tools"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Strong in Python or TypeScript"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Solid relational database experience"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Working knowledge of cloud infrastructure"
+        },
+        {
+          "category": "career",
+          "phrase": "3+ years of full-stack engineering experience"
+        }
+      ]
+    },
+    {
+      "company": "Cozmo AI",
+      "title": "Applied ML Engineer",
+      "location": "New York, NY, US / Bengaluru, KA, IN / Bengaluru, Karnataka, IN / Dubai, Dubai, AE",
+      "url": "https://www.ycombinator.com/companies/cozmo-ai/jobs/YFtovo3-applied-ml-engineer",
+      "posted": "",
+      "via": "YC",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "Wire model outputs into the agents running live claims"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "LLM engineering for extraction and agent tool use"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "Structured extraction from documents, photos or call transcripts"
+        },
+        {
+          "category": "evals",
+          "phrase": "Design the labeling and evaluation strategy"
+        },
+        {
+          "category": "evals",
+          "phrase": "Rigor about labels and leakage"
+        },
+        {
+          "category": "training",
+          "phrase": "Ship the first estimation models to production"
+        },
+        {
+          "category": "training",
+          "phrase": "Strong applied ML on tabular and structured data"
+        },
+        {
+          "category": "infra",
+          "phrase": "ingestion, schema design, feature pipelines, storage and orchestration"
+        },
+        {
+          "category": "infra",
+          "phrase": "training pipelines, experiment tracking, serving, monitoring"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Python, SQL, dbt or Spark"
+        },
+        {
+          "category": "career",
+          "phrase": "2 to 6 years shipping ML systems to production"
+        }
+      ]
+    },
+    {
+      "company": "Monte Carlo",
+      "title": "Applied AI Engineer",
+      "location": "Remote • United States",
+      "url": "https://wellfound.com/jobs/5101833-applied-ai-engineer",
+      "posted": "2026-11-23",
+      "via": "Wellfound",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "You've built agents in production with real users"
+        },
+        {
+          "category": "agents",
+          "phrase": "the model uses tools and decides what to do next"
+        },
+        {
+          "category": "agents",
+          "phrase": "Design and ship agent-powered features"
+        },
+        {
+          "category": "evals",
+          "phrase": "You've run evals and monitored agents after launch"
+        },
+        {
+          "category": "evals",
+          "phrase": "golden datasets, regression suites, offline and online scoring"
+        },
+        {
+          "category": "evals",
+          "phrase": "traces, failure taxonomies, cost and latency budgets"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "Own retrieval and context pipelines over customer metadata"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "Building and maintaining MCP servers"
+        },
+        {
+          "category": "models",
+          "phrase": "understand models well enough to reason about how they behave"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Python is your daily language"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "You use AI tools every day"
+        },
+        {
+          "category": "career",
+          "phrase": "3+ years in ML, data science, or software engineering"
+        }
+      ]
+    },
+    {
+      "company": "TestSprite",
+      "title": "Staff AI Engineer (Agents & LLM Systems)",
+      "location": "Seattle",
+      "url": "https://wellfound.com/jobs/4810067-staff-ai-engineer-agents-llm-systems",
+      "posted": "2026-12-03",
+      "via": "Wellfound",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "own the architecture of our agent platform"
+        },
+        {
+          "category": "evals",
+          "phrase": "get judged and repair themselves"
+        },
+        {
+          "category": "evals",
+          "phrase": "Experience with software testing"
+        },
+        {
+          "category": "models",
+          "phrase": "Deep understanding of AI and LLMs"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Strong algorithms and CS fundamentals"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Strong system architecture skills"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Passion for AI developer tools"
+        },
+        {
+          "category": "career",
+          "phrase": "5+ years building production software"
+        }
+      ]
+    },
+    {
+      "company": "Socure",
+      "title": "AI Engineer",
+      "location": "New York City",
+      "url": "https://wellfound.com/jobs/5116850-ai-engineer",
+      "posted": "2026-11-16",
+      "via": "Wellfound",
+      "skills": [
+        {
+          "category": "agents",
+          "phrase": "Build multi-step, tool-augmented agent workflows"
+        },
+        {
+          "category": "agents",
+          "phrase": "planner–executor and reflection-based architectures"
+        },
+        {
+          "category": "agents",
+          "phrase": "incorporate human-in-the-loop controls, including approval gates"
+        },
+        {
+          "category": "agents",
+          "phrase": "at least one agentic framework (e.g. LangGraph, CrewAI or AutoGen)"
+        },
+        {
+          "category": "evals",
+          "phrase": "continuous performance assessment, failure-mode analysis"
+        },
+        {
+          "category": "context-rag",
+          "phrase": "RAG pipelines, vector databases, knowledge graphs"
+        },
+        {
+          "category": "tools-mcp",
+          "phrase": "structured tool integration via MCP (Model Context Protocol)"
+        },
+        {
+          "category": "safety",
+          "phrase": "prompt injection prevention, hallucinations mitigation"
+        },
+        {
+          "category": "infra",
+          "phrase": "AWS-hosted LLM infrastructure (Bedrock, AgentCore/Strands, Lambda, SageMaker)"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Deep hands-on experience with LLM APIs"
+        },
+        {
+          "category": "api-sdk",
+          "phrase": "Strong Python skills"
+        },
+        {
+          "category": "career",
+          "phrase": "8+ years of software engineering experience"
+        }
+      ]
+    }
+  ]
+}
