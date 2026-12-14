@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-14",
+  "source": "skills.sh",
+  "note": "All Time 第 11-14、21-23、27-29、32-45 名和第 48-50 名在页面上被折叠（同一仓库的「+N more」），未列出；Trending 第 2-4、9-13、15-27 名被折叠，trending 取前 10 个列出名字的行（Trending 第 1、5-8、14、28-31 名）；安装量是页面上四舍五入后的数字",
+  "skills": [
+    {
+      "name": "find-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "installs": 4800000,
+      "desc_zh": "当用户需要扩展能力时，从开放生态中发现并安装专门的智能体技能。"
+    },
+    {
+      "name": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "installs": 2000000,
+      "desc_zh": "快速、持久化的浏览器自动化，在连续的智能体命令之间保持会话连续性。"
+    },
+    {
+      "name": "design-mobile-apps",
+      "repo": "designed-by-ai/skills",
+      "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "installs": 2000000,
+      "desc_zh": "使用 Sleek 设计移动应用界面、编辑 Sleek 项目，并用 React Native 或 HTML 实现其设计。"
+    },
+    {
+      "name": "hyperframes-cli",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+      "installs": 1900000,
+      "desc_zh": "用于对 HyperFrames 视频合成进行脚手架搭建、校验、预览和渲染的命令行工具包。"
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "installs": 1900000,
+      "desc_zh": "基于 HTML 的视频合成，带有动画、字幕、音频响应式视觉效果和场景转场。"
+    },
+    {
+      "name": "media-use",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+      "installs": 1800000,
+      "desc_zh": "为 HyperFrames 视频获取或制作各种媒体：音乐、音效、图片、图标、徽标、配音、虚拟形象和生成视频、转录文本、抠图等。"
+    },
+    {
+      "name": "reddit-automation",
+      "repo": "flowkit-labs/skills",
+      "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
+      "installs": 1700000,
+      "desc_zh": "在 Reddit 上找到真正需要你所做之物的人——并回复切实有用的内容，同时坦诚说明你是谁。"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+      "installs": 1700000,
+      "desc_zh": "一种穷追不舍的访谈技能，通过系统性的提问对计划和设计进行压力测试。"
+    },
+    {
+      "name": "hyperframes-registry",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+      "installs": 1700000,
+      "desc_zh": "通过注册表安装可复用的区块和组件，并将其接入 HyperFrames 合成中。"
+    },
+    {
+      "name": "grill-with-docs",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+      "installs": 1500000,
+      "desc_zh": "一种穷追不舍的设计质询，对照你的领域模型对计划进行压力测试，并就地打磨术语。"
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+      "installs": 1200000,
+      "desc_zh": "独特的生产级前端界面，通过有意为之的设计选择摒弃千篇一律的 AI 审美。"
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/handoff",
+      "installs": 1200000,
+      "desc_zh": "将对话总结成交接文档，以便在智能体之间无缝切换。"
+    },
+    {
+      "name": "prototype",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/prototype",
+      "installs": 1200000,
+      "desc_zh": "构建一个用完即弃的原型来回答一个设计问题。"
+    },
+    {
+      "name": "triage",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/triage",
+      "installs": 1200000,
+      "desc_zh": "由状态机驱动的问题分诊，带有基于角色的工作流管理和智能体简报生成。"
+    },
+    {
+      "name": "ui-taste",
+      "repo": "uizze.sh",
+      "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+      "installs": 1200000,
+      "desc_zh": "为你的智能体提供一套工作流，用于选择布局、修正视觉层级，并打磨你在使用应用时注意到的细节。"
+    },
+    {
+      "name": "ai-video-generation",
+      "repo": "101-skills/superpowers",
+      "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "installs": 1200000,
+      "desc_zh": "通过 inference.sh CLI，使用 Google Veo、Seedance 2.0、HappyHorse、Wan、Grok 以及 40 多个模型生成 AI 视频。"
+    },
+    {
+      "name": "domain-modeling",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+      "installs": 1100000,
+      "desc_zh": "构建并打磨项目的领域模型。"
+    },
+    {
+      "name": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "installs": 1100000,
+      "desc_zh": "所有 Remotion 技能的路由入口。"
+    },
+    {
+      "name": "codebase-design",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/codebase-design",
+      "installs": 1100000,
+      "desc_zh": "用于设计深模块的共享词汇。"
+    },
+    {
+      "name": "hyperframes-animation",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "installs": 1000000,
+      "desc_zh": "HyperFrames 的全部动画知识：原子级动效规则、多阶段场景蓝图、场景转场和更广泛的动效设计技巧等。"
+    },
+    {
+      "name": "lark-doc",
+      "repo": "open.feishu.cn",
+      "url": "https://www.skills.sh/site/open.feishu.cn/lark-doc",
+      "installs": 993000,
+      "desc_zh": ""
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "installs": 986600,
+      "desc_zh": "React 与 Next.js 性能优化，涵盖 70 条按影响程度排定优先级的规则。"
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "repo": "open.feishu.cn",
+      "url": "https://www.skills.sh/site/open.feishu.cn/lark-openapi-explorer",
+      "installs": 986500,
+      "desc_zh": "当现有 skill 或 lark-cli 已注册的 API 覆盖不了需求时，从飞书官方 markdown 文档库逐层查找原生 OpenAPI 接口，再用 lark-cli api 直接调用完成任务。"
+    }
+  ],
+  "trending": [
+    {
+      "name": "ai-video-generation",
+      "repo": "beltsh/superpowers",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "installs": 29400,
+      "desc_zh": "通过 inference.sh CLI，使用 Google Veo、Seedance 2.5、Kling、HappyHorse、Wan、Grok 以及 40 多个模型生成 AI 视频。"
+    },
+    {
+      "name": "design-mobile-apps",
+      "repo": "designed-by-ai/skills",
+      "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "installs": 18200,
+      "desc_zh": "使用 Sleek 设计移动应用界面、编辑 Sleek 项目，并用 React Native 或 HTML 实现其设计。"
+    },
+    {
+      "name": "find-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "installs": 12300,
+      "desc_zh": "当用户需要扩展能力时，从开放生态中发现并安装专门的智能体技能。"
+    },
+    {
+      "name": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "installs": 11900,
+      "desc_zh": "快速、持久化的浏览器自动化，在连续的智能体命令之间保持会话连续性。"
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "installs": 11600,
+      "desc_zh": "基于 HTML 的视频合成，带有动画、字幕、音频响应式视觉效果和场景转场。"
+    },
+    {
+      "name": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "installs": 7800,
+      "desc_zh": "所有 Remotion 技能的路由入口。"
+    },
+    {
+      "name": "agent-browser",
+      "repo": "beltsh/superpowers",
+      "url": "https://www.skills.sh/beltsh/superpowers/agent-browser",
+      "installs": 5700,
+      "desc_zh": "通过 inference.sh 为 AI 智能体提供浏览器自动化：浏览网页、用 @e 引用操作页面元素、截图和录制视频，可用于抓取、填表、点击、上传文件和执行 JavaScript。"
+    },
+    {
+      "name": "grilling",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grilling",
+      "installs": 4700,
+      "desc_zh": "就某个计划、决策或想法对用户进行毫不留情的追问。"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+      "installs": 4500,
+      "desc_zh": "一种穷追不舍的访谈技能，通过系统性的提问对计划和设计进行压力测试。"
+    },
+    {
+      "name": "anti-prose-slop",
+      "repo": "proseify.xyz",
+      "url": "https://www.skills.sh/site/proseify.xyz/anti-prose-slop",
+      "installs": 4300,
+      "desc_zh": "防止 AI 写作智能体产出千篇一律的文字：借助 Proseify MCP（精选公有领域语料加引导式起草流程）写出有辨识度、可发表的长文，需先连接 Proseify MCP。"
+    }
+  ]
+}
