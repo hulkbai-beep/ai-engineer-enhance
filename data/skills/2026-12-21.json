@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-21",
+  "source": "skills.sh",
+  "note": "All Time 第 11-13、21-23、27-29 名和第 31-48 名在页面上被折叠（同一仓库的「+N more」），未列出；Trending 第 2-25、27-46、48-67、69-79、81-91、93-103、105-112 名被折叠，trending 取前 10 个列出名字的行（Trending 第 1、26、47、68、80、92、104、113-115 名）；安装量是页面上四舍五入后的数字",
+  "skills": [
+    {
+      "name": "find-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "installs": 4900000,
+      "desc_zh": "当用户需要扩展能力时，从开放生态中发现并安装专门的智能体技能。"
+    },
+    {
+      "name": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "installs": 2200000,
+      "desc_zh": "快速、持久化的浏览器自动化，在连续的智能体命令之间保持会话连续性。"
+    },
+    {
+      "name": "design-mobile-apps",
+      "repo": "designed-by-ai/skills",
+      "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "installs": 2100000,
+      "desc_zh": "使用 Sleek 设计移动应用界面、编辑 Sleek 项目，并用 React Native 或 HTML 实现其设计。"
+    },
+    {
+      "name": "hyperframes-cli",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+      "installs": 2000000,
+      "desc_zh": "用于对 HyperFrames 视频合成进行脚手架搭建、校验、预览和渲染的命令行工具包。"
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "installs": 2000000,
+      "desc_zh": "基于 HTML 的视频合成，带有动画、字幕、音频响应式视觉效果和场景转场。"
+    },
+    {
+      "name": "media-use",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+      "installs": 1900000,
+      "desc_zh": "为 HyperFrames 视频获取或制作各种媒体：音乐、音效、图片、图标、徽标、配音、虚拟形象和生成视频、转录文本、抠图等。"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+      "installs": 1700000,
+      "desc_zh": "一种穷追不舍的访谈技能，通过系统性的提问对计划和设计进行压力测试。"
+    },
+    {
+      "name": "reddit-automation",
+      "repo": "flowkit-labs/skills",
+      "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
+      "installs": 1700000,
+      "desc_zh": "在 Reddit 上找到真正需要你所做之物的人——并回复切实有用的内容，同时坦诚说明你是谁。"
+    },
+    {
+      "name": "hyperframes-registry",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+      "installs": 1700000,
+      "desc_zh": "通过注册表安装可复用的区块和组件，并将其接入 HyperFrames 合成中。"
+    },
+    {
+      "name": "grill-with-docs",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+      "installs": 1500000,
+      "desc_zh": "一种穷追不舍的设计质询，对照你的领域模型对计划进行压力测试，并就地打磨术语。"
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+      "installs": 1300000,
+      "desc_zh": "独特的生产级前端界面，通过有意为之的设计选择摒弃千篇一律的 AI 审美。"
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+      "installs": 1300000,
+      "desc_zh": "为工程类技能提供的配置脚手架，用于定位问题跟踪器、分诊标签和领域文档。"
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/handoff",
+      "installs": 1300000,
+      "desc_zh": "将对话总结成交接文档，以便在智能体之间无缝切换。"
+    },
+    {
+      "name": "ui-taste",
+      "repo": "uizze.sh",
+      "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+      "installs": 1200000,
+      "desc_zh": "为你的智能体提供一套工作流，用于选择布局、修正视觉层级，并打磨你在使用应用时注意到的细节。"
+    },
+    {
+      "name": "prototype",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/prototype",
+      "installs": 1200000,
+      "desc_zh": "构建一个用完即弃的原型来回答一个设计问题。"
+    },
+    {
+      "name": "triage",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/triage",
+      "installs": 1200000,
+      "desc_zh": "由状态机驱动的问题分诊，带有基于角色的工作流管理和智能体简报生成。"
+    },
+    {
+      "name": "ai-video-generation",
+      "repo": "101-skills/superpowers",
+      "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "installs": 1200000,
+      "desc_zh": "通过 inference.sh CLI，使用 Google Veo、Seedance 2.0、HappyHorse、Wan、Grok 以及 40 多个模型生成 AI 视频。"
+    },
+    {
+      "name": "domain-modeling",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+      "installs": 1100000,
+      "desc_zh": "构建并打磨项目的领域模型。"
+    },
+    {
+      "name": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "installs": 1100000,
+      "desc_zh": "所有 Remotion 技能的路由入口。"
+    },
+    {
+      "name": "codebase-design",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/codebase-design",
+      "installs": 1100000,
+      "desc_zh": "用于设计深模块的共享词汇。"
+    },
+    {
+      "name": "lark-doc",
+      "repo": "open.feishu.cn",
+      "url": "https://www.skills.sh/site/open.feishu.cn/lark-doc",
+      "installs": 1000000,
+      "desc_zh": ""
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "installs": 1000000,
+      "desc_zh": "React 与 Next.js 性能优化，涵盖 70 条按影响程度排定优先级的规则。"
+    },
+    {
+      "name": "hyperframes-animation",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "installs": 1000000,
+      "desc_zh": "HyperFrames 的全部动画知识：原子级动效规则、多阶段场景蓝图、场景转场和更广泛的动效设计技巧等。"
+    }
+  ],
+  "trending": [
+    {
+      "name": "vercel-react-best-practices",
+      "repo": "vercel-react-kit.surge.sh",
+      "url": "https://www.skills.sh/site/vercel-react-kit.surge.sh/vercel-react-best-practices",
+      "installs": 103800,
+      "desc_zh": "React、Next.js 和 Vercel 中 Vercel React 最佳实践的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "tailwind-v4-theme",
+      "repo": "shadcn-tokens-ui.surge.sh",
+      "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/tailwind-v4-theme",
+      "installs": 79900,
+      "desc_zh": "shadcn/ui、Tailwind CSS 和设计令牌中 Tailwind v4 主题的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "audio",
+      "repo": "ai-video-gen-kit.surge.sh",
+      "url": "https://www.skills.sh/site/ai-video-gen-kit.surge.sh/audio",
+      "installs": 78200,
+      "desc_zh": "音频方面的生产工程指南、配置校验规则和严格的运行时模式。"
+    },
+    {
+      "name": "remotion-video-templates",
+      "repo": "remotion-motion-pro.surge.sh",
+      "url": "https://www.skills.sh/site/remotion-motion-pro.surge.sh/remotion-video-templates",
+      "installs": 76800,
+      "desc_zh": "Remotion 与程序化动态图形中 Remotion 视频模板的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "mcp-tools-schema-zod",
+      "repo": "mcp-server-pro.surge.sh",
+      "url": "https://www.skills.sh/site/mcp-server-pro.surge.sh/mcp-tools-schema-zod",
+      "installs": 76000,
+      "desc_zh": "MCP 服务器中用 Zod 定义工具 schema 的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "mongodb",
+      "repo": "supabase-rls-kit.surge.sh",
+      "url": "https://www.skills.sh/site/supabase-rls-kit.surge.sh/mongodb",
+      "installs": 75900,
+      "desc_zh": "MongoDB 的生产工程指南、配置校验规则和严格的运行时模式。"
+    },
+    {
+      "name": "remotion-audio-sync",
+      "repo": "remotion-motion-pro.surge.sh",
+      "url": "https://www.skills.sh/site/remotion-motion-pro.surge.sh/remotion-audio-sync",
+      "installs": 75500,
+      "desc_zh": "Remotion 与程序化动态图形中音频同步的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "shadcn-date-picker",
+      "repo": "shadcn-tokens-ui.surge.sh",
+      "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/shadcn-date-picker",
+      "installs": 74900,
+      "desc_zh": "shadcn/ui、Tailwind CSS 和设计令牌中 shadcn 日期选择器的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "shadcn-combobox-search",
+      "repo": "shadcn-tokens-ui.surge.sh",
+      "url": "https://www.skills.sh/site/shadcn-tokens-ui.surge.sh/shadcn-combobox-search",
+      "installs": 74900,
+      "desc_zh": "shadcn/ui、Tailwind CSS 和设计令牌中 shadcn 可搜索下拉框（combobox）的生产工程指南、模式与最佳实践。"
+    },
+    {
+      "name": "mcp-prompts-definitions",
+      "repo": "mcp-server-pro.surge.sh",
+      "url": "https://www.skills.sh/site/mcp-server-pro.surge.sh/mcp-prompts-definitions",
+      "installs": 74700,
+      "desc_zh": "MCP 服务器中定义 prompts 的生产工程指南、模式与最佳实践。"
+    }
+  ]
+}
