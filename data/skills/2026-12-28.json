@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-28",
+  "source": "skills.sh",
+  "note": "All Time 第 9-11、14-16、19-22 名和第 36-45 名在页面上被折叠（同一仓库的「+N more」），未列出；Trending 榜已下线：/trending 现在 307 跳转到首页，首页只有 All Time 榜（Vercel 12 月 21 日的安全公告说，恶意 skill 借 surge.sh 来源冒用热门名字刷上 Hot/Trending 榜，surge.sh 来源已被移出排行榜并禁止收录），所以本周没有 trending；安装量是页面上四舍五入后的数字",
+  "skills": [
+    {
+      "name": "find-skills",
+      "repo": "vercel-labs/skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "installs": 4900000,
+      "desc_zh": "当用户需要扩展能力时，从开放生态中发现并安装专门的智能体技能。"
+    },
+    {
+      "name": "agent-browser",
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "installs": 2300000,
+      "desc_zh": "快速、持久化的浏览器自动化，在连续的智能体命令之间保持会话连续性。"
+    },
+    {
+      "name": "hyperframes-cli",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+      "installs": 2100000,
+      "desc_zh": "用于对 HyperFrames 视频合成进行脚手架搭建、校验、预览和渲染的命令行工具包。"
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "installs": 2000000,
+      "desc_zh": "基于 HTML 的视频合成，带有动画、字幕、音频响应式视觉效果和场景转场。"
+    },
+    {
+      "name": "media-use",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+      "installs": 1900000,
+      "desc_zh": "为 HyperFrames 视频获取或制作各种媒体：音乐、音效、图片、图标、徽标、配音、虚拟形象和生成视频、转录文本、抠图等。"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+      "installs": 1800000,
+      "desc_zh": "一种穷追不舍的访谈技能，通过系统性的提问对计划和设计进行压力测试。"
+    },
+    {
+      "name": "hyperframes-registry",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+      "installs": 1800000,
+      "desc_zh": "通过注册表安装可复用的区块和组件，并将其接入 HyperFrames 合成中。"
+    },
+    {
+      "name": "grill-with-docs",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+      "installs": 1500000,
+      "desc_zh": "一种穷追不舍的设计质询，对照你的领域模型对计划进行压力测试，并就地打磨术语。"
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+      "installs": 1300000,
+      "desc_zh": "独特的生产级前端界面，通过有意为之的设计选择摒弃千篇一律的 AI 审美。"
+    },
+    {
+      "name": "setup-matt-pocock-skills",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+      "installs": 1300000,
+      "desc_zh": "为工程类技能提供的配置脚手架，用于定位问题跟踪器、分诊标签和领域文档。"
+    },
+    {
+      "name": "remotion-best-practices",
+      "repo": "remotion-dev/skills",
+      "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "installs": 1200000,
+      "desc_zh": "所有 Remotion 技能的路由入口。"
+    },
+    {
+      "name": "domain-modeling",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+      "installs": 1200000,
+      "desc_zh": "构建并打磨项目的领域模型。"
+    },
+    {
+      "name": "web-design-guidelines",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "installs": 1000000,
+      "desc_zh": "按 Web Interface Guidelines 审查 UI 代码，适用于审查界面、检查无障碍、审计设计和用户体验等请求。"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "installs": 1000000,
+      "desc_zh": "React 与 Next.js 性能优化，涵盖 70 条按影响程度排定优先级的规则。"
+    },
+    {
+      "name": "hyperframes-animation",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "installs": 1000000,
+      "desc_zh": "HyperFrames 的全部动画知识：原子级动效规则、多阶段场景蓝图、场景转场和更广泛的动效设计技巧等。"
+    },
+    {
+      "name": "implement",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/implement",
+      "installs": 1000000,
+      "desc_zh": "根据规格说明或一组工单实现一项工作。"
+    },
+    {
+      "name": "ask-matt",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
+      "installs": 981300,
+      "desc_zh": "询问哪个技能或流程适合你的情况，是这个仓库所有技能的路由入口。"
+    },
+    {
+      "name": "to-spec",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/to-spec",
+      "installs": 961800,
+      "desc_zh": "把当前对话整理成规格说明并发布到项目的问题跟踪器：不再访谈，只综合已经讨论过的内容。"
+    },
+    {
+      "name": "microsoft-foundry",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "installs": 955800,
+      "desc_zh": "端到端构建、部署、评测、优化、微调和管理 Microsoft Foundry 上的 agent、模型和资源。"
+    },
+    {
+      "name": "to-tickets",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
+      "installs": 955500,
+      "desc_zh": "把计划、规格或当前对话拆成一组注明阻塞关系的「曳光弹」式工单，发布到配置好的跟踪器。"
+    },
+    {
+      "name": "wayfinder",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/wayfinder",
+      "installs": 950700,
+      "desc_zh": "把超出单个 agent 会话容量的大块工作规划成问题跟踪器上的一张决策工单地图，逐个解决直到路线清晰。"
+    },
+    {
+      "name": "azure-diagnostics",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-diagnostics",
+      "installs": 946300,
+      "desc_zh": "借助 AppLens、Azure Monitor 和资源健康状态排查 Azure 生产问题，也支持没有实时访问权限时仅凭证据诊断。"
+    },
+    {
+      "name": "azure-prepare",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-prepare",
+      "installs": 945400,
+      "desc_zh": "为基于 azd 的 Azure 项目做部署准备：生成 azure.yaml、基础设施代码（Bicep/Terraform）和 Dockerfile。"
+    },
+    {
+      "name": "research",
+      "repo": "mattpocock/skills",
+      "url": "https://www.skills.sh/mattpocock/skills/research",
+      "installs": 949100,
+      "desc_zh": "针对一个问题查阅高可信的一手资料，把结论写成仓库里的 Markdown 文件，适合把查资料的活交给后台 agent。"
+    },
+    {
+      "name": "azure-ai",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-ai",
+      "installs": 944800,
+      "desc_zh": "构建和排查 Azure AI Search、语音、文档智能、翻译、视觉、内容安全和 OpenAI 等应用。"
+    },
+    {
+      "name": "hyperframes-core",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-core",
+      "installs": 931900,
+      "desc_zh": "HyperFrames 的合成契约——构建一个可渲染的项目。"
+    },
+    {
+      "name": "design-taste-frontend",
+      "repo": "leonxlnx/taste-skill",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+      "installs": 937600,
+      "desc_zh": "tasteskill v2，反「AI 味」的前端技能：从 247 个精选画廊网站的研究中提炼出的网站美术指导。"
+    },
+    {
+      "name": "azure-messaging",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-messaging",
+      "installs": 933300,
+      "desc_zh": "排查和解决 Azure Event Hubs 与 Service Bus 消息 SDK 的连接失败、认证错误和消息处理等问题。"
+    },
+    {
+      "name": "hyperframes-creative",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-creative",
+      "installs": 918000,
+      "desc_zh": "面向 HyperFrames 视频的非动画类创意指导。"
+    },
+    {
+      "name": "azure-compute",
+      "repo": "microsoft/azure-skills",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-compute",
+      "installs": 898200,
+      "desc_zh": "Azure 虚拟机和规模集的路由技能：创建虚拟机、推荐规格、比较价格、自动扩缩容、容量预留等。"
+    }
+  ],
+  "trending": []
+}
